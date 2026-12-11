@@ -21,6 +21,12 @@
     return file || 'index.html';
   };
 
+  const getHrefFilename = (href) => {
+    if (!href) return '';
+    const clean = href.split('#')[0].split('?')[0];
+    return clean.substring(clean.lastIndexOf('/') + 1) || 'index.html';
+  };
+
   const initNavigation = () => {
     const header = document.querySelector('.site-header');
     const curtain = document.querySelector('.page-transition-curtain');
@@ -30,8 +36,8 @@
 
     // Sync active state across desktop and mobile navigation
     document.querySelectorAll('.nav-link, .mobile-nav-link').forEach((link) => {
-      const href = link.getAttribute('href');
-      if (href === currentFile) {
+      const hrefFile = getHrefFilename(link.getAttribute('href'));
+      if (hrefFile === currentFile) {
         link.setAttribute('aria-current', 'page');
       } else {
         link.removeAttribute('aria-current');
@@ -114,7 +120,7 @@
           if (isExternal) return;
 
           // Only animate page-to-page navigation
-          const targetFile = href.split('#')[0];
+          const targetFile = getHrefFilename(href);
           if (targetFile === currentFile) return;
 
           e.preventDefault();

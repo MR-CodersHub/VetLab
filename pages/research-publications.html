@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research Publications — VetLab Sample Scientific Archive &amp; Editorial Standards</title>
+  <meta name="description" content="Browse VetLab's editorial research publications structure, filterable sample records, methodology summaries, and reproducibility standards.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23071e26'/%3E%3Cpath d='M20 18h24M26 18v12l-9 18a4 4 0 0 0 3.6 6h22.8a4 4 0 0 0 3.6-6l-9-18V18' fill='none' stroke='%232ee6d6' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='42' r='4' fill='%23f45d48'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('vetlab-theme');
+        if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+        else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.setAttribute('data-theme', 'dark');
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="page-transition-curtain" aria-hidden="true"><span class="curtain-mark">VetLab // Publications</span></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="../index.html" aria-label="VetLab Home">
+        <span class="brand-emblem" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/><circle cx="12" cy="15.5" r="1.5" fill="currentColor"/></svg></span>
+        <span class="brand-text"><span class="brand-name">VetLab</span><span class="brand-tag">Research Systems</span></span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="../index.html">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="research-areas.html">Research Areas</a>
+        <a class="nav-link" href="laboratory-services.html">Laboratory Services</a>
+        <a class="nav-link" href="animal-research.html">Animal Research</a>
+        <a class="nav-link" href="research-publications.html" aria-current="page">Publications</a>
+        <a class="nav-link" href="facilities.html">Facilities</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle dark and light theme" aria-pressed="false">
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          <span class="theme-label-text">Dark Mode</span>
+        </button>
+        <button class="mobile-menu-btn" type="button" data-mobile-menu-toggle aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-nav-drawer" class="mobile-drawer" aria-hidden="true">
+    <nav aria-label="Mobile navigation">
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" href="../index.html"><span>Home</span><span class="mobile-nav-num">01</span></a></li>
+        <li><a class="mobile-nav-link" href="about.html"><span>About</span><span class="mobile-nav-num">02</span></a></li>
+        <li><a class="mobile-nav-link" href="research-areas.html"><span>Research Areas</span><span class="mobile-nav-num">03</span></a></li>
+        <li><a class="mobile-nav-link" href="laboratory-services.html"><span>Laboratory Services</span><span class="mobile-nav-num">04</span></a></li>
+        <li><a class="mobile-nav-link" href="animal-research.html"><span>Animal Research</span><span class="mobile-nav-num">05</span></a></li>
+        <li><a class="mobile-nav-link" href="research-publications.html"><span>Research Publications</span><span class="mobile-nav-num">06</span></a></li>
+        <li><a class="mobile-nav-link" href="facilities.html"><span>Facilities</span><span class="mobile-nav-num">07</span></a></li>
+        <li><a class="mobile-nav-link" href="contact.html"><span>Contact</span><span class="mobile-nav-num">08</span></a></li>
+      </ul>
+    </nav>
+    <p class="mono-code" style="color:var(--text-on-dark-muted);">VetLab // Research Publications Archive</p>
+  </div>
+
+  <main id="main-content">
+    <!-- SECTION 1: Academic Journal Masthead Hero -->
+    <section class="section-band band-ivory" aria-labelledby="pub-hero-heading">
+      <div class="container">
+        <div class="journal-masthead">
+          <span>VETLAB EDITORIAL REPOSITORY</span>
+          <span>SAMPLE DEMONSTRATION ARCHIVE // ILLUSTRATIVE ENTRIES ONLY</span>
+          <span>OPEN-METHODS FORMAT</span>
+        </div>
+
+        <div class="split-asymmetric">
+          <div>
+            <span class="eyebrow">Scientific Publishing Structure</span>
+            <h1 id="pub-hero-heading" style="margin-bottom:1.15rem;">
+              Veterinary Research <span class="italic-accent">Publications</span> &amp; Findings
+            </h1>
+            <p class="lead">
+              Designed in the tradition of peer-reviewed scientific journals, this showcase organizes research categories, methodological summaries, and external paper references.
+            </p>
+            <div class="notice-banner" style="margin-top:1.35rem;">
+              <svg class="notice-banner__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+              <div><strong>Transparency Notice:</strong> Because no institutional publication database was supplied with this project, all entries below are clearly marked as <em>Sample Demonstration Entries</em>. No authors, journal titles, DOIs, or scientific results are fabricated.</div>
+            </div>
+          </div>
+
+          <figure class="media-frame" style="height:360px;margin:0;" data-parallax="-0.04">
+            <img src="../assets/images/publications-hero-journal.jpg" alt="Scientific laboratory research literature and cellular documentation workspace" width="900" height="620" loading="eager">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Featured Sample Monograph Spread -->
+    <section class="section-band band-subtle" aria-labelledby="pub-spotlight-heading">
+      <div class="container split-asymmetric--reverse split-asymmetric">
+        <figure class="media-frame" style="height:360px;margin:0;" data-reveal="left">
+          <img src="../assets/images/publications-spotlight-cell.jpg" alt="Immunofluorescence microscopy showing cellular adhesion architecture" width="900" height="620" loading="lazy">
+        </figure>
+
+        <div data-reveal="right">
+          <span class="specimen-pill specimen-pill--amber" style="margin-bottom:0.85rem;">FEATURED SAMPLE MONOGRAPH</span>
+          <h2 id="pub-spotlight-heading" style="margin-bottom:1rem;">Cellular Architecture &amp; Reproducibility Metadata</h2>
+          <p class="drop-cap" style="color:var(--text-secondary);">
+            Every peer-reviewed record inside a production VetLab deployment pairs imaging metadata, specimen provenance identifiers, protocol versioning, and open-repository links into one structured summary view.
+          </p>
+          <p style="color:var(--text-secondary);">
+            Inspect the sample layout drawer to preview how full abstracts, ethics declarations, and external DOI links appear once real publications are connected.
+          </p>
+          <div class="btn-group" style="margin-top:1.5rem;">
+            <button type="button" class="btn btn--primary" data-open-spotlight-modal>Inspect Sample Monograph Layout</button>
+            <a class="btn btn--ghost" href="https://europepmc.org/" target="_blank" rel="noopener noreferrer">Browse Europe PMC (External)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: Filterable & Searchable Sample Publication Repository -->
+    <section class="section-band band-elevated" id="repository" aria-labelledby="pub-repo-heading">
+      <div class="container" data-reveal>
+        <div style="margin-bottom:1.5rem;">
+          <span class="eyebrow">Sample Publication Catalog</span>
+          <h2 id="pub-repo-heading">Filterable Repository Structure</h2>
+          <p id="pub-count-label" class="mono-code" style="color:var(--text-muted);margin-top:0.5rem;"></p>
+        </div>
+
+        <div class="pub-filter-bar">
+          <div class="scope-chip-group" style="margin:0;" role="group" aria-label="Filter publications by discipline">
+            <button type="button" class="scope-chip" data-pub-filter="All" aria-pressed="true">All</button>
+            <button type="button" class="scope-chip" data-pub-filter="Pathology" aria-pressed="false">Pathology</button>
+            <button type="button" class="scope-chip" data-pub-filter="Microbiology" aria-pressed="false">Microbiology</button>
+            <button type="button" class="scope-chip" data-pub-filter="Genetics" aria-pressed="false">Genetics</button>
+            <button type="button" class="scope-chip" data-pub-filter="Disease Studies" aria-pressed="false">Disease Studies</button>
+            <button type="button" class="scope-chip" data-pub-filter="Diagnostics" aria-pressed="false">Diagnostics</button>
+            <button type="button" class="scope-chip" data-pub-filter="Welfare" aria-pressed="false">Welfare</button>
+          </div>
+          <label for="pub-search-input" class="sr-only">Search sample publications</label>
+          <input id="pub-search-input" class="pub-search-input" type="search" placeholder="Search sample records or tags...">
+        </div>
+
+        <div id="publications-ledger" class="pub-ledger-list" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: SVG Cross-Disciplinary Taxonomy Graphic -->
+    <section class="section-band band-dark" aria-labelledby="pub-taxonomy-heading">
+      <div class="container split-asymmetric">
+        <div data-reveal="left">
+          <span class="eyebrow eyebrow--on-dark">Knowledge Linking</span>
+          <h2 id="pub-taxonomy-heading" style="margin-bottom:1rem;">Connecting Publications to Specimen Provenance</h2>
+          <p class="lead">
+            Rather than leaving scientific papers detached from underlying lab records, VetLab links each manuscript structure to its specimen taxonomy, methodology template, and 3Rs transparency statement.
+          </p>
+          <p style="color:var(--text-on-dark-muted);">
+            This structural diagram illustrates how five research disciplines share cross-cutting methodological indices.
+          </p>
+        </div>
+
+        <div data-reveal="right" style="padding:1.5rem;border-radius:var(--radius-lg);background:rgba(255,255,255,0.03);border:1px solid var(--border-on-dark);">
+          <svg viewBox="0 0 420 260" width="100%" height="250" role="img" aria-label="Cross-disciplinary VetLab taxonomy linking Pathology, Microbiology, Genetics, Disease Studies, Diagnostics, and Animal Welfare">
+            <line x1="210" y1="130" x2="80" y2="55" stroke="#0abab5" stroke-width="2" stroke-dasharray="4 4"/>
+            <line x1="210" y1="130" x2="340" y2="55" stroke="#f45d48" stroke-width="2" stroke-dasharray="4 4"/>
+            <line x1="210" y1="130" x2="70" y2="205" stroke="#22d3ee" stroke-width="2" stroke-dasharray="4 4"/>
+            <line x1="210" y1="130" x2="350" y2="205" stroke="#f6c453" stroke-width="2" stroke-dasharray="4 4"/>
+            <line x1="210" y1="130" x2="210" y2="230" stroke="#34d399" stroke-width="2" stroke-dasharray="4 4"/>
+            <circle cx="210" cy="130" r="36" fill="#071e26" stroke="#2ee6d6" stroke-width="2.5"/>
+            <text x="210" y="134" text-anchor="middle" fill="#f4f9fa" font-family="var(--font-mono)" font-size="11">VETLAB</text>
+            <circle cx="80" cy="55" r="22" fill="#0d3a49" stroke="#0abab5" stroke-width="2"/>
+            <text x="80" y="59" text-anchor="middle" fill="#e6f7f8" font-size="9" font-family="var(--font-mono)">PATHOLOGY</text>
+            <circle cx="340" cy="55" r="22" fill="#2e1816" stroke="#f45d48" stroke-width="2"/>
+            <text x="340" y="59" text-anchor="middle" fill="#ffe6e2" font-size="9" font-family="var(--font-mono)">MICROBIO</text>
+            <circle cx="70" cy="205" r="22" fill="#0b2840" stroke="#22d3ee" stroke-width="2"/>
+            <text x="70" y="209" text-anchor="middle" fill="#dff8ff" font-size="9" font-family="var(--font-mono)">GENETICS</text>
+            <circle cx="350" cy="205" r="22" fill="#2b2410" stroke="#f6c453" stroke-width="2"/>
+            <text x="350" y="209" text-anchor="middle" fill="#fff5d6" font-size="9" font-family="var(--font-mono)">DIAGNOSTIC</text>
+            <circle cx="210" cy="230" r="22" fill="#0a2e23" stroke="#34d399" stroke-width="2"/>
+            <text x="210" y="234" text-anchor="middle" fill="#dffceb" font-size="9" font-family="var(--font-mono)">WELFARE</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: Peer Review & Editorial Integrity Standards -->
+    <section class="section-band band-ivory" aria-labelledby="pub-integrity-heading">
+      <div class="container split-asymmetric--reverse split-asymmetric">
+        <figure class="media-frame" style="height:330px;margin:0;" data-reveal="left">
+          <img src="../assets/images/publications-integrity-review.jpg" alt="Scientific workspace dedicated to collaborative peer review and documentation analysis" width="900" height="600" loading="lazy">
+        </figure>
+
+        <div data-reveal="right">
+          <span class="eyebrow eyebrow--coral">Editorial Integrity</span>
+          <h2 id="pub-integrity-heading" style="margin-bottom:1rem;">Reproducible Reporting Standards</h2>
+          <p class="lead">
+            Scientific credibility rests on honest reporting of both positive observations and inconclusive or negative results.
+          </p>
+          <ul style="color:var(--text-secondary);padding-left:1.25rem;">
+            <li><strong>Complete Method Disclosures:</strong> Documenting species cohorts, fixatives, reagent controls, and exclusion criteria.</li>
+            <li><strong>Open External Linking:</strong> Attaching verified public identifiers (DOIs, PubMed Central, Europe PMC) only when authentic published records exist.</li>
+            <li><strong>Zero Fabrication Policy:</strong> Clearly separating illustrative UI schema records from peer-reviewed institutional output.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: Collaborative Manuscript Invitation Band -->
+    <section class="section-band band-navy" aria-labelledby="pub-cta-heading">
+      <div class="container container--narrow" style="text-align:center;" data-reveal>
+        <span class="eyebrow eyebrow--on-dark">Open Science &amp; Collaboration</span>
+        <h2 id="pub-cta-heading" style="margin-bottom:1.1rem;">Collaborate on Veterinary Research Documentation</h2>
+        <p class="lead" style="margin-inline:auto;max-width:56ch;margin-bottom:2rem;">
+          Inquire about institutional partnerships, shared specimen repositories, or structured research dataset workflows.
+        </p>
+        <div class="btn-group" style="justify-content:center;">
+          <a class="btn btn--coral" href="contact.html">Initiate Research Enquiry</a>
+          <a class="btn btn--ghost" href="research-areas.html">View Research Disciplines</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-mark" href="../index.html" style="color:#f4f9fa;"><span class="brand-emblem" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/><circle cx="12" cy="15.5" r="1.5" fill="currentColor"/></svg></span><span class="brand-text"><span class="brand-name">VetLab</span><span class="brand-tag" style="color:#89aeb8;">Veterinary Research Systems</span></span></a>
+          <p class="footer-brand-desc">Veterinary Research &amp; Animal Laboratory Management System designed for transparent specimen workflows, scientific collaboration, and animal welfare stewardship.</p>
+        </div>
+        <div><h3 class="footer-col-title">Research</h3><ul class="footer-links"><li><a href="about.html">About VetLab</a></li><li><a href="research-areas.html">Research Areas</a></li><li><a href="animal-research.html">Animal Research &amp; Welfare</a></li><li><a href="research-publications.html">Research Publications</a></li></ul></div>
+        <div><h3 class="footer-col-title">Operations</h3><ul class="footer-links"><li><a href="laboratory-services.html">Laboratory Services</a></li><li><a href="facilities.html">Facilities &amp; Infrastructure</a></li><li><a href="contact.html">Enquiry Studio</a></li></ul></div>
+        <div><h3 class="footer-col-title">System Transparency</h3><div class="footer-note-box">All publication cards displayed here are clearly labeled sample records illustrating repository structure without fabricated authors or DOIs.</div></div>
+      </div>
+      <div class="footer-bottom"><span>VetLab — Veterinary Research &amp; Animal Laboratory Management System</span><span class="mono-code">HTML5 / CSS3 / ES6 / Native WebGL</span></div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+  <div id="vetlab-modal-backdrop" class="vetlab-modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="vetlab-modal-title"><div class="vetlab-modal"><div style="display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;margin-bottom:1rem;"><h3 id="vetlab-modal-title" data-modal-title>Details</h3><button type="button" class="btn btn--ghost btn--sm" data-modal-close>Close</button></div><div data-modal-body></div></div></div>
+
+  <script defer src="../js/core/theme.js"></script>
+  <script defer src="../js/core/navigation.js"></script>
+  <script defer src="../js/core/motion.js"></script>
+  <script defer src="../js/core/components.js"></script>
+  <script defer src="../js/data/vetlab-data.js"></script>
+  <script defer src="../js/webgl/math.js"></script>
+  <script defer src="../js/webgl/geometry.js"></script>
+  <script defer src="../js/webgl/engine.js"></script>
+  <script defer src="../js/webgl/scenes.js"></script>
+  <script defer src="../js/pages/interactions.js"></script>
+</body>
+</html>
