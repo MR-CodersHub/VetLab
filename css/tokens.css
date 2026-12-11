@@ -1,0 +1,148 @@
+/* ==========================================================================
+   VetLab Design System Tokens
+   Colorway: Midnight Teal, Electric Cyan, Coral, Amber, Botanical Green, Ivory
+   ========================================================================== */
+
+:root {
+  /* Core Brand Spectrum (Theme-invariant scientific accents) */
+  --teal-950: #041319;
+  --teal-900: #071e26;
+  --teal-850: #092731;
+  --teal-800: #0c3340;
+  --teal-700: #114758;
+  --navy-950: #071222;
+  --navy-900: #0c1c33;
+
+  --cyan-400: #22d3ee;
+  --cyan-500: #00c4d9;
+  --turquoise-400: #2ee6d6;
+  --turquoise-500: #0abab5;
+  --turquoise-600: #07908c;
+
+  --coral-400: #ff7e6e;
+  --coral-500: #f45d48;
+  --coral-600: #d94430;
+  --amber-400: #f6c453;
+  --amber-500: #e59d23;
+  --orange-400: #ff8a3d;
+
+  --botanical-400: #34d399;
+  --botanical-500: #1ca86e;
+  --botanical-600: #138554;
+  --sage-100: #e5efe9;
+  --sage-200: #cde2d6;
+
+  /* Light Mode Surfaces & Typography */
+  --bg-page: #f7f5ef;
+  --bg-elevated: #fdfcf9;
+  --bg-subtle: #ede9df;
+  --bg-muted: #e2ddd1;
+  --bg-dark-band: #071e26;
+  --bg-navy-band: #0b192c;
+  --bg-sage-band: #e6f0ea;
+
+  --text-primary: #0b2029;
+  --text-secondary: #2e4852;
+  --text-muted: #56707a;
+  --text-on-dark: #f4f7f7;
+  --text-on-dark-muted: #a6c4cc;
+
+  --accent-primary: #078d89;
+  --accent-bright: #00b8cc;
+  --accent-warm: #e6513b;
+  --accent-amber: #cc8414;
+  --accent-green: #168757;
+
+  --border-subtle: rgba(11, 32, 41, 0.11);
+  --border-strong: rgba(11, 32, 41, 0.24);
+  --border-on-dark: rgba(190, 238, 245, 0.16);
+
+  --glass-bg: rgba(253, 252, 249, 0.78);
+  --glass-dark-bg: rgba(7, 30, 38, 0.78);
+  --header-bg: rgba(247, 245, 239, 0.86);
+
+  --shadow-sm: 0 4px 16px rgba(6, 27, 35, 0.06);
+  --shadow-md: 0 14px 36px rgba(6, 27, 35, 0.1);
+  --shadow-lg: 0 28px 64px rgba(4, 19, 25, 0.18);
+  --shadow-glow-cyan: 0 0 32px rgba(34, 211, 238, 0.24);
+
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Fluid Type Scale */
+  --text-xs: clamp(0.74rem, 0.71rem + 0.15vw, 0.82rem);
+  --text-sm: clamp(0.86rem, 0.83rem + 0.2vw, 0.95rem);
+  --text-base: clamp(0.98rem, 0.94rem + 0.25vw, 1.08rem);
+  --text-lg: clamp(1.12rem, 1.05rem + 0.4vw, 1.32rem);
+  --text-xl: clamp(1.35rem, 1.2rem + 0.85vw, 1.85rem);
+  --text-2xl: clamp(1.8rem, 1.45rem + 1.65vw, 2.75rem);
+  --text-3xl: clamp(2.3rem, 1.7rem + 2.75vw, 4rem);
+  --text-hero: clamp(2.85rem, 2rem + 4.1vw, 5.4rem);
+
+  /* Layout & Spacing */
+  --container-max: 1360px;
+  --container-narrow: 980px;
+  --gutter: clamp(1.2rem, 3vw, 2.75rem);
+  --section-pad: clamp(4.25rem, 7.5vw, 7.5rem);
+  --header-height: 76px;
+
+  /* Radii & Motion */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 26px;
+  --radius-xl: 40px;
+  --radius-pill: 999px;
+
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-smooth: cubic-bezier(0.25, 0.8, 0.25, 1);
+  --transition-fast: 220ms var(--ease-smooth);
+  --transition-med: 420ms var(--ease-expo);
+  --transition-slow: 750ms var(--ease-expo);
+
+  /* WebGL theme cues */
+  --webgl-bg-r: 0.027;
+  --webgl-bg-g: 0.118;
+  --webgl-bg-b: 0.149;
+}
+
+/* Dark Mode Palette */
+[data-theme="dark"] {
+  --bg-page: #05151b;
+  --bg-elevated: #0a222c;
+  --bg-subtle: #0e2c38;
+  --bg-muted: #143947;
+  --bg-dark-band: #030e13;
+  --bg-navy-band: #071324;
+  --bg-sage-band: #08241d;
+
+  --text-primary: #eef6f7;
+  --text-secondary: #c1d8dd;
+  --text-muted: #84a6af;
+  --text-on-dark: #f4f9fa;
+  --text-on-dark-muted: #9ec0c9;
+
+  --accent-primary: #2ee6d6;
+  --accent-bright: #3be8ff;
+  --accent-warm: #ff7a66;
+  --accent-amber: #f6c453;
+  --accent-green: #34d399;
+
+  --border-subtle: rgba(190, 238, 245, 0.12);
+  --border-strong: rgba(190, 238, 245, 0.26);
+  --border-on-dark: rgba(190, 238, 245, 0.18);
+
+  --glass-bg: rgba(9, 32, 41, 0.8);
+  --glass-dark-bg: rgba(4, 18, 24, 0.82);
+  --header-bg: rgba(5, 21, 27, 0.86);
+
+  --shadow-sm: 0 4px 18px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 16px 40px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 28px 68px rgba(0, 0, 0, 0.56);
+  --shadow-glow-cyan: 0 0 36px rgba(46, 230, 214, 0.25);
+
+  --webgl-bg-r: 0.015;
+  --webgl-bg-g: 0.075;
+  --webgl-bg-b: 0.098;
+}
