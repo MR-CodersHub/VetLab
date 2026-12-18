@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>VetLab — Veterinary Research &amp; Animal Laboratory Management System</title>
-  <meta name="description" content="VetLab is a modern Veterinary Research & Animal Laboratory Management System uniting pathology, microbiology, genetics, ethical animal care, and traceable laboratory workflows.">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23071e26'/%3E%3Cpath d='M20 18h24M26 18v12l-9 18a4 4 0 0 0 3.6 6h22.8a4 4 0 0 0 3.6-6l-9-18V18' fill='none' stroke='%232ee6d6' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='42' r='4' fill='%23f45d48'/%3E%3C/svg%3E">
+  <meta name="description" content="VetLab is a Veterinary Research & Animal Laboratory Management System uniting pathology, microbiology, genetics, ethical animal care, and traceable laboratory workflows.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2312292e'/%3E%3Cpath d='M20 18h24M26 18v12l-9 18a4 4 0 0 0 3.6 6h22.8a4 4 0 0 0 3.6-6l-9-18V18' fill='none' stroke='%23c4ecc7' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='42' r='4' fill='%23c4ecc7'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
   <script>
     (function () {
       try {
@@ -25,58 +25,19 @@
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/components.css">
-  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/home.css">
 </head>
-<body>
+<body class="sapho-home">
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <div class="page-transition-curtain" aria-hidden="true">
     <span class="curtain-mark">VetLab // Transitioning Module</span>
   </div>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-mark" href="index.html" aria-label="VetLab Home">
-        <span class="brand-emblem" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/>
-            <circle cx="12" cy="15.5" r="1.5" fill="currentColor"/>
-          </svg>
-        </span>
-        <span class="brand-text">
-          <span class="brand-name">VetLab</span>
-          <span class="brand-tag">Research Systems</span>
-        </span>
-      </a>
-
-      <nav class="primary-nav" aria-label="Primary navigation">
-        <a class="nav-link" href="index.html" aria-current="page">Home</a>
-        <a class="nav-link" href="pages/about.html">About</a>
-        <a class="nav-link" href="pages/research-areas.html">Research Areas</a>
-        <a class="nav-link" href="pages/laboratory-services.html">Laboratory Services</a>
-        <a class="nav-link" href="pages/animal-research.html">Animal Research</a>
-        <a class="nav-link" href="pages/research-publications.html">Publications</a>
-        <a class="nav-link" href="pages/facilities.html">Facilities</a>
-        <a class="nav-link" href="pages/contact.html">Contact</a>
-      </nav>
-
-      <div class="header-actions">
-        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle dark and light theme" aria-pressed="false">
-          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
-          <span class="theme-label-text">Dark Mode</span>
-        </button>
-        <button class="mobile-menu-btn" type="button" data-mobile-menu-toggle aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-        </button>
-      </div>
-    </div>
-  </header>
-
   <div id="mobile-nav-drawer" class="mobile-drawer" aria-hidden="true">
     <nav aria-label="Mobile navigation">
       <ul class="mobile-nav-list">
-        <li><a class="mobile-nav-link" href="index.html"><span>Home</span><span class="mobile-nav-num">01</span></a></li>
+        <li><a class="mobile-nav-link" href="index.html" aria-current="page"><span>Home</span><span class="mobile-nav-num">01</span></a></li>
         <li><a class="mobile-nav-link" href="pages/about.html"><span>About</span><span class="mobile-nav-num">02</span></a></li>
         <li><a class="mobile-nav-link" href="pages/research-areas.html"><span>Research Areas</span><span class="mobile-nav-num">03</span></a></li>
         <li><a class="mobile-nav-link" href="pages/laboratory-services.html"><span>Laboratory Services</span><span class="mobile-nav-num">04</span></a></li>
@@ -90,284 +51,413 @@
   </div>
 
   <main id="main-content">
-    <!-- SECTION 1: Immersive Native WebGL Hero -->
-    <section class="section-band home-hero" aria-label="VetLab Introduction">
-      <div class="home-hero__webgl-bg" data-webgl-host>
-        <canvas class="webgl-canvas" data-webgl-scene="hero-dna" aria-label="Interactive 3D DNA double helix and molecular capsid visualization. Drag to rotate."></canvas>
-      </div>
-
-      <div class="container home-hero__grid">
-        <div>
-          <span class="eyebrow eyebrow--on-dark">Veterinary Research &amp; Animal Laboratory Management</span>
-          <h1 class="home-hero__title">
-            Advancing <span class="italic-accent">Veterinary</span> Discovery Through Precision Science
-          </h1>
-          <p class="home-hero__subtitle">
-            VetLab unifies biological research workflows, specimen chain-of-custody, diagnostic inquiry, and animal welfare governance in one disciplined laboratory architecture.
-          </p>
-          <div class="btn-group">
-            <a class="btn btn--primary" href="pages/research-areas.html" data-magnetic>
-              Explore Research Areas
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-            </a>
-            <a class="btn btn--ghost" href="pages/laboratory-services.html" data-magnetic>Laboratory Services</a>
-          </div>
+    <!-- SECTION 01: Dark Teal Hero + Floating White Navigation Panel + WebGL Particle Wave -->
+    <section class="sapho-hero-wrap" aria-label="VetLab Introduction">
+      <div class="sapho-hero">
+        <div class="sapho-hero__canvas-layer">
+          <canvas class="sapho-hero__canvas" data-home-wave aria-label="Interactive flowing scientific particle wave visualization"></canvas>
         </div>
 
-        <div class="home-hero__right-stack" data-webgl-host>
-          <figure class="home-hero__cutout" data-parallax="-0.08" style="margin:0;">
-            <img src="assets/images/home-hero-microscopy.jpg" alt="Fluorescent confocal microscopy lens inspecting glowing turquoise and coral cellular filaments" width="600" height="600" loading="eager">
-          </figure>
-          <div class="home-hero__controls-dock" role="group" aria-label="Interactive 3D molecular view controls">
-            <button type="button" class="webgl-mode-btn is-active" data-scene-mode="helix" aria-pressed="true">Double Helix</button>
-            <button type="button" class="webgl-mode-btn" data-scene-mode="capsid" aria-pressed="false">Bio-Capsid</button>
-            <button type="button" class="webgl-mode-btn" data-scene-mode="lattice" aria-pressed="false">Lattice</button>
-            <button type="button" class="webgl-mode-btn" data-scene-xray aria-pressed="false">X-Ray</button>
+        <header class="sapho-topbar">
+          <a class="sapho-brand" href="index.html" aria-label="VetLab Home">
+            <span class="sapho-brand__mark" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/>
+                <circle cx="12" cy="15.5" r="1.4" fill="currentColor"/>
+              </svg>
+            </span>
+            <span class="sapho-brand__name">VetLab</span>
+          </a>
+
+          <div class="sapho-nav-panel">
+            <nav class="sapho-nav-links" aria-label="Primary navigation">
+              <a class="nav-link" href="index.html" aria-current="page">Home</a>
+              <a class="nav-link" href="pages/about.html">About</a>
+              <a class="nav-link" href="pages/research-areas.html">Research</a>
+              <a class="nav-link" href="pages/laboratory-services.html">Services</a>
+              <a class="nav-link" href="pages/animal-research.html">Welfare</a>
+              <a class="nav-link" href="pages/research-publications.html">Publications</a>
+              <a class="nav-link" href="pages/facilities.html">Facilities</a>
+            </nav>
+
+            <div class="sapho-nav-actions">
+              <a class="sapho-btn sapho-btn--outline-light sapho-btn--compact" href="pages/contact.html">Contact</a>
+              <a class="sapho-btn sapho-btn--dark sapho-btn--compact" href="pages/laboratory-services.html">Lab Services</a>
+              <button class="sapho-theme-icon-btn" type="button" data-theme-toggle aria-label="Toggle dark and light theme" aria-pressed="false" title="Toggle theme">
+                <svg class="theme-icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                <svg class="theme-icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                <span class="theme-label-text sr-only">Dark Mode</span>
+              </button>
+              <button class="mobile-menu-btn" type="button" data-mobile-menu-toggle aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+              </button>
+            </div>
           </div>
-          <span class="mono-code" style="color:rgba(205,232,238,0.75);font-size:0.72rem;">Interactive WebGL 3D // Drag anywhere in scene to orbit</span>
+        </header>
+
+        <div class="sapho-hero__body">
+          <h1 class="sapho-hero__headline">
+            Veterinary research<br>
+            <span class="sapho-muted--on-dark">unified, not fragmented.</span>
+          </h1>
+
+          <div class="sapho-hero__lower">
+            <p class="sapho-hero__desc">
+              VetLab unifies biological research workflows, specimen chain-of-custody, diagnostic inquiry, and animal welfare governance in one disciplined laboratory architecture.
+            </p>
+            <div class="sapho-hero__ctas">
+              <a class="sapho-btn sapho-btn--mint" href="pages/laboratory-services.html" data-magnetic>
+                Explore Services
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+              <a class="sapho-btn sapho-btn--outline-dark" href="pages/research-areas.html" data-magnetic>
+                Research Areas
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 2: Asymmetric Manifesto & Dual-Layer Photo Collage -->
-    <section class="section-band band-ivory" aria-labelledby="home-mission-heading">
-      <div class="container home-manifesto-grid">
-        <div data-reveal="left">
-          <div class="oversized-numeral" aria-hidden="true">01</div>
-          <span class="eyebrow">Mission &amp; Architecture</span>
-          <h2 id="home-mission-heading" style="margin-bottom:1.25rem;">
-            Where <span class="italic-accent">Cellular Rigor</span> Meets Ethical Stewardship
+    <!-- SECTION 02: Overlapping Off-White Information Panel -->
+    <section class="sapho-overlap-section" aria-labelledby="home-mission-heading">
+      <div class="sapho-overlap-card" data-reveal>
+        <div>
+          <span class="sapho-eyebrow sapho-eyebrow--mint">Laboratory Platform</span>
+          <h2 id="home-mission-heading" class="sapho-overlap-title">
+            Where cellular rigor<br>
+            <span class="sapho-muted">meets ethical stewardship.</span>
           </h2>
-          <p class="lead">
-            Modern veterinary inquiry generates complex multi-disciplinary threads—from histopathology glass slides and microbial cultures to genomic sequence libraries and long-term animal wellness logs.
+          <p class="sapho-overlap-copy">
+            Modern veterinary inquiry generates interconnected threads across histopathology slides, microbial cultures, genomic sequence manifests, and long-term animal wellness records.
           </p>
-          <p style="color:var(--text-secondary);">
-            VetLab structures these workflows into a cohesive management system so pathologists, microbiologists, geneticists, and veterinary caregivers operate from shared specimen provenance, transparent method documentation, and verifiable welfare checkpoints.
+          <p class="sapho-overlap-copy">
+            VetLab links pathologists, microbiologists, geneticists, and veterinary caregivers around shared specimen provenance, transparent method logs, and verifiable welfare checkpoints.
           </p>
-          <div class="btn-group" style="margin-top:1.75rem;">
-            <a class="btn btn--ghost" href="pages/about.html">Read Our Scientific Approach</a>
+          <div class="sapho-tag-row" aria-label="Core VetLab domains">
+            <span class="sapho-tag">Pathology</span>
+            <span class="sapho-tag">Microbiology</span>
+            <span class="sapho-tag">Animal Genetics</span>
+            <span class="sapho-tag">Disease Studies</span>
+            <span class="sapho-tag">Diagnostics</span>
           </div>
+          <a class="sapho-btn sapho-btn--outline-light" href="pages/about.html">
+            Scientific Approach
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
         </div>
 
-        <div class="home-collage" data-reveal="right">
-          <figure class="media-frame home-collage__primary" data-parallax="0.06" style="margin:0;">
+        <div class="sapho-overlap-media">
+          <figure class="sapho-photo-frame" style="height:360px;">
             <img src="assets/images/home-about-researcher.jpg" alt="Veterinary scientist examining stained histological tissue slides at a precision binocular microscope in a sunlit research lab" width="720" height="960" loading="lazy">
           </figure>
-          <figure class="media-frame home-collage__secondary" data-parallax="-0.09" style="margin:0;">
+          <figure class="sapho-photo-frame" style="height:360px;">
             <img src="assets/images/home-about-petri.jpg" alt="Macro view of translucent scientific culture plates with turquoise and amber media beside sterile micropipette tips" width="800" height="600" loading="lazy">
           </figure>
-          <aside class="home-collage__tag" aria-label="Laboratory traceability principle">
-            <span class="specimen-pill specimen-pill--coral" style="margin-bottom:0.45rem;">SYSTEM PRINCIPLE</span>
-            <p style="font-size:0.86rem;font-weight:600;margin:0;">Unified Specimen Lineage Across 5 Core Disciplines</p>
-          </aside>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 3: Interactive Orbital Research Pillars Index -->
-    <section class="section-band band-subtle" aria-labelledby="home-pillars-heading">
-      <div class="container">
-        <div style="max-width:68ch;margin-bottom:2.8rem;" data-reveal>
-          <span class="eyebrow eyebrow--coral">Research Scope</span>
-          <h2 id="home-pillars-heading">Five Interconnected Veterinary Disciplines</h2>
-        </div>
+    <!-- SECTION 03: Key Verified Project Metrics & System Comparison -->
+    <section class="sapho-metrics-section" aria-labelledby="home-metrics-heading">
+      <div class="sapho-container">
+        <div class="sapho-metrics-card" data-reveal>
+          <span class="sapho-eyebrow">Verified Platform Structure</span>
+          <h2 id="home-metrics-heading" class="sr-only">Verified VetLab Architecture Metrics</h2>
 
-        <div class="home-pillars-layout">
-          <div data-reveal="left">
-            <div class="pillars-list" role="group" aria-label="Select a veterinary research discipline">
-              <button type="button" class="pillar-row-btn is-active" data-pillar-key="pathology" aria-pressed="true">
-                <span><strong>01.</strong> Veterinary Pathology</span>
-                <span class="mono-code">HISTO</span>
-              </button>
-              <button type="button" class="pillar-row-btn" data-pillar-key="microbiology" aria-pressed="false">
-                <span><strong>02.</strong> Veterinary Microbiology</span>
-                <span class="mono-code">CULTURE</span>
-              </button>
-              <button type="button" class="pillar-row-btn" data-pillar-key="genetics" aria-pressed="false">
-                <span><strong>03.</strong> Animal Genetics</span>
-                <span class="mono-code">GENOME</span>
-              </button>
-              <button type="button" class="pillar-row-btn" data-pillar-key="disease" aria-pressed="false">
-                <span><strong>04.</strong> Animal Disease Studies</span>
-                <span class="mono-code">IMMUNO</span>
-              </button>
-              <button type="button" class="pillar-row-btn" data-pillar-key="diagnostics" aria-pressed="false">
-                <span><strong>05.</strong> Diagnostic Research</span>
-                <span class="mono-code">ASSAY</span>
-              </button>
+          <div class="sapho-metrics-grid">
+            <div class="sapho-metric-item">
+              <div class="sapho-metric-value">5</div>
+              <div class="sapho-metric-label">Core veterinary research disciplines unified across one traceable laboratory thread.</div>
+            </div>
+            <div class="sapho-metric-item">
+              <div class="sapho-metric-value">4</div>
+              <div class="sapho-metric-label">Specimen lifecycle stages from controlled arrival and stabilization through cryogenic archival.</div>
+            </div>
+            <div class="sapho-metric-item">
+              <div class="sapho-metric-value">3Rs</div>
+              <div class="sapho-metric-label">Replacement, Reduction, and Refinement ethical principles embedded in study governance.</div>
             </div>
           </div>
 
-          <div class="pillar-preview-stage" data-reveal="right">
-            <div style="display:grid;grid-template-columns:110px 1fr;gap:1.5rem;align-items:center;margin-bottom:1.35rem;">
-              <svg viewBox="0 0 120 120" width="110" height="110" aria-hidden="true">
-                <circle cx="60" cy="60" r="50" fill="none" stroke="var(--border-strong)" stroke-width="2" stroke-dasharray="4 6"/>
-                <circle id="pillars-dial-indicator" cx="60" cy="60" r="38" fill="none" stroke="#0abab5" stroke-width="8" stroke-dasharray="54 185" stroke-linecap="round" style="transform-origin:60px 60px;transition:transform 480ms cubic-bezier(0.16,1,0.3,1),stroke 300ms ease;"/>
-                <circle cx="60" cy="60" r="14" fill="var(--bg-subtle)" stroke="var(--accent-primary)" stroke-width="2"/>
-              </svg>
+          <div class="sapho-bars-row">
+            <div class="sapho-bar-group">
               <div>
-                <p class="mono-code" data-pillar-code style="color:var(--accent-primary);margin-bottom:0.25rem;">DISCIPLINE 01 // PATHOLOGY</p>
-                <h3 data-pillar-title>Veterinary Pathology</h3>
+                <div class="sapho-bar-meta">
+                  <span>Traditional Siloed Laboratory Logs</span>
+                  <span class="mono-code">1 isolated bench</span>
+                </div>
+                <div class="sapho-bar-track"><div class="sapho-bar-fill" style="width:20%;"></div></div>
+              </div>
+              <div>
+                <div class="sapho-bar-meta">
+                  <span>VetLab Unified Research Architecture</span>
+                  <span class="mono-code">5 linked disciplines</span>
+                </div>
+                <div class="sapho-bar-track"><div class="sapho-bar-fill sapho-bar-fill--active" style="width:100%;"></div></div>
               </div>
             </div>
-            <p data-pillar-summary style="color:var(--text-secondary);">
-              Cellular, histological, and anatomical investigation of tissue architecture, morphological alterations, and organ-system responses across animal species.
-            </p>
-            <ul data-pillar-focus style="padding-left:1.25rem;margin-bottom:1.5rem;">
-              <li>Digital whole-slide histology indexing and annotation workflows</li>
-              <li>Tissue specimen chain-of-custody from gross examination to paraffin block</li>
-              <li>Cross-species comparative cellular morphology reference cataloging</li>
-            </ul>
-            <figure class="media-frame" style="height:210px;margin:0 0 1.25rem;">
-              <img src="assets/images/home-pillars-specimen.jpg" alt="Optical quartz laboratory cuvettes refracting cyan and amber illumination inside a research spectrometer" width="800" height="600" loading="lazy">
-            </figure>
-            <a class="btn btn--primary btn--sm" href="pages/research-areas.html">Inspect 3D Discipline Models</a>
+
+            <div class="sapho-focal-stat">
+              <span class="sapho-focal-stat__num">8</span>
+              <span class="sapho-metric-label" style="font-size:0.85rem;">dedicated system modules linking research, services, animal care, facilities, and enquiries.</span>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 4: Interactive 3D Sample Lifecycle Stage -->
-    <section class="section-band band-navy" aria-labelledby="home-lifecycle-heading">
-      <div class="container">
-        <div style="max-width:62ch;margin-bottom:2.5rem;" data-reveal>
-          <span class="eyebrow eyebrow--on-dark">3D Workflow Simulation</span>
-          <h2 id="home-lifecycle-heading">Traceable Specimen Lifecycle in Real-Time 3D</h2>
-          <p class="lead">Select each processing stage to transition the native WebGL centrifuge and cryo-vial rotor model.</p>
+    <!-- SECTION 04: Research & Laboratory Capabilities (Asymmetrical White vs Dark Teal Panels) -->
+    <section class="sapho-cap-section" aria-labelledby="home-pillars-heading">
+      <div class="sapho-container">
+        <div class="sapho-cap-header" data-reveal>
+          <div>
+            <span class="sapho-eyebrow">Capabilities &amp; Disciplines</span>
+            <h2 id="home-pillars-heading">
+              The workflow hasn't connected.<br>
+              <span class="sapho-muted">Until now.</span>
+            </h2>
+          </div>
+          <p class="sapho-overlap-copy" style="margin:0;">
+            Select any of VetLab's five veterinary research disciplines below to inspect its specimen indexing scope, analytical focus, and laboratory linkages.
+          </p>
         </div>
 
-        <div class="lifecycle-grid">
-          <div class="webgl-stage" style="height:460px;" data-webgl-host data-reveal="scale">
-            <canvas class="webgl-canvas" data-webgl-scene="centrifuge-lifecycle" aria-label="Interactive 3D laboratory centrifuge rotor and sample vial array"></canvas>
-            <div class="webgl-hud">
-              <div class="webgl-hud-top">
-                <span class="webgl-status-chip" data-lifecycle-badge>STAGE 01</span>
-                <div class="webgl-controls">
-                  <button type="button" class="webgl-mode-btn" data-scene-xray aria-pressed="false">X-Ray</button>
-                  <button type="button" class="webgl-mode-btn" data-scene-reset>Reset View</button>
+        <div class="sapho-cap-grid" data-reveal>
+          <!-- White Interactive Selector Panel -->
+          <div class="sapho-cap-white">
+            <div>
+              <div class="sapho-panel-head">
+                <span class="mono-code" style="font-size:0.74rem;letter-spacing:0.06em;">RESEARCH DISCIPLINES</span>
+                <span class="sapho-pill-badge">5 modules</span>
+              </div>
+
+              <div class="sapho-discipline-list" style="margin-top:1.15rem;" role="group" aria-label="Select a veterinary research discipline">
+                <button type="button" class="sapho-discipline-btn is-active" data-pillar-key="pathology" aria-pressed="true">
+                  <span>01. Veterinary Pathology</span>
+                  <span class="mono-code" style="font-size:0.7rem;">HISTO</span>
+                </button>
+                <button type="button" class="sapho-discipline-btn" data-pillar-key="microbiology" aria-pressed="false">
+                  <span>02. Veterinary Microbiology</span>
+                  <span class="mono-code" style="font-size:0.7rem;">CULTURE</span>
+                </button>
+                <button type="button" class="sapho-discipline-btn" data-pillar-key="genetics" aria-pressed="false">
+                  <span>03. Animal Genetics</span>
+                  <span class="mono-code" style="font-size:0.7rem;">GENOME</span>
+                </button>
+                <button type="button" class="sapho-discipline-btn" data-pillar-key="disease" aria-pressed="false">
+                  <span>04. Animal Disease Studies</span>
+                  <span class="mono-code" style="font-size:0.7rem;">IMMUNO</span>
+                </button>
+                <button type="button" class="sapho-discipline-btn" data-pillar-key="diagnostics" aria-pressed="false">
+                  <span>05. Diagnostic Research</span>
+                  <span class="mono-code" style="font-size:0.7rem;">ASSAY</span>
+                </button>
+              </div>
+            </div>
+
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:1rem;border-top:1px solid var(--sapho-border);">
+              <span class="mono-code" style="font-size:0.72rem;color:var(--sapho-ink-muted);">Explore service workflows</span>
+              <a class="sapho-btn sapho-btn--outline-light sapho-btn--compact" href="pages/laboratory-services.html">Laboratory Services</a>
+            </div>
+          </div>
+
+          <!-- Dark Teal Active Capability Detail Panel -->
+          <div class="sapho-cap-dark">
+            <div>
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem;margin-bottom:1.1rem;padding-bottom:0.85rem;border-bottom:1px solid rgba(255,255,255,0.14);">
+                <span class="mono-code" data-pillar-code style="font-size:0.72rem;color:rgba(255,255,255,0.72);">DISCIPLINE 01 // PATHOLOGY</span>
+                <span class="sapho-pill-badge sapho-pill-badge--mint">Active Scope</span>
+              </div>
+
+              <h3 data-pillar-title style="font-size:clamp(1.45rem,2vw,1.9rem);color:#ffffff;margin-bottom:0.75rem;">Veterinary Pathology</h3>
+              <p data-pillar-summary style="font-size:0.93rem;line-height:1.62;color:rgba(235,244,245,0.82);margin-bottom:1.15rem;">
+                Cellular, histological, and anatomical investigation of tissue architecture, morphological alterations, and organ-system responses across animal species.
+              </p>
+              <ul class="sapho-cap-dark__list" data-pillar-focus>
+                <li>Digital whole-slide histology indexing and annotation workflows</li>
+                <li>Tissue specimen chain-of-custody from gross examination to paraffin block</li>
+                <li>Cross-species comparative cellular morphology reference cataloging</li>
+              </ul>
+
+              <a class="sapho-btn sapho-btn--mint" href="pages/research-areas.html">
+                Inspect 3D Models
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+
+            <figure class="sapho-photo-frame" style="height:290px;border-color:rgba(255,255,255,0.16);">
+              <img src="assets/images/home-pillars-specimen.jpg" alt="Fluorescence microscopy revealing cellular microtubule architecture inside a veterinary pathology study" width="800" height="600" loading="lazy">
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 05: Research Workflow (Dark Surround + White Panel + 4-Stage Rail + 3D Centrifuge) -->
+    <section class="sapho-workflow-section" aria-labelledby="home-lifecycle-heading">
+      <div class="sapho-container">
+        <div class="sapho-workflow-layout" data-reveal>
+          <div class="sapho-workflow-panel">
+            <div class="sapho-workflow-top">
+              <div>
+                <span class="sapho-eyebrow sapho-eyebrow--mint" data-lifecycle-badge>STAGE 01</span>
+                <h2 id="home-lifecycle-heading" data-lifecycle-title style="font-size:clamp(1.75rem,2.4vw,2.35rem);margin-bottom:0.85rem;">
+                  Controlled Specimen Intake
+                </h2>
+                <p data-lifecycle-detail style="font-size:0.95rem;line-height:1.65;color:var(--sapho-ink-body);margin-bottom:1.25rem;">
+                  Samples receive unique barcoded specimen identifiers, species metadata, collection timestamp, and cold-chain temperature verification upon arrival.
+                </p>
+                <div style="display:flex;flex-wrap:wrap;gap:0.45rem;">
+                  <button type="button" class="sapho-btn sapho-btn--outline-light sapho-btn--compact" data-scene-xray aria-pressed="false">Toggle X-Ray</button>
+                  <button type="button" class="sapho-btn sapho-btn--outline-light sapho-btn--compact" data-scene-reset>Reset 3D View</button>
                 </div>
               </div>
-              <div class="webgl-hud-bottom">
-                <span class="webgl-status-chip" data-lifecycle-title>Controlled Specimen Intake</span>
+
+              <div class="sapho-workflow-stage-box" data-webgl-host>
+                <canvas class="webgl-canvas" data-webgl-scene="centrifuge-lifecycle" aria-label="Interactive 3D laboratory centrifuge rotor and sample vial array"></canvas>
+              </div>
+            </div>
+
+            <!-- Signature Horizontal 4-Stage Progression Track -->
+            <div class="sapho-rail-wrap">
+              <div class="sapho-rail-bar" aria-hidden="true">
+                <div id="sapho-rail-fill" class="sapho-rail-fill"></div>
+              </div>
+
+              <div class="sapho-rail-steps" role="group" aria-label="Sample processing lifecycle stages">
+                <button type="button" class="sapho-rail-step is-active" data-lifecycle-step="intake" aria-pressed="true">
+                  <span class="sapho-rail-dot" aria-hidden="true">✓</span>
+                  <span class="mono-code" style="font-size:0.7rem;">01 INTAKE</span>
+                </button>
+                <button type="button" class="sapho-rail-step" data-lifecycle-step="stabilize" aria-pressed="false">
+                  <span class="sapho-rail-dot" aria-hidden="true"></span>
+                  <span class="mono-code" style="font-size:0.7rem;">02 STABILIZATION</span>
+                </button>
+                <button type="button" class="sapho-rail-step" data-lifecycle-step="assay" aria-pressed="false">
+                  <span class="sapho-rail-dot" aria-hidden="true"></span>
+                  <span class="mono-code" style="font-size:0.7rem;">03 ASSAY EXECUTION</span>
+                </button>
+                <button type="button" class="sapho-rail-step" data-lifecycle-step="archive" aria-pressed="false">
+                  <span class="sapho-rail-dot" aria-hidden="true"></span>
+                  <span class="mono-code" style="font-size:0.7rem;">04 ARCHIVE REVIEW</span>
+                </button>
               </div>
             </div>
           </div>
 
-          <div data-reveal="right">
-            <div class="lifecycle-steps" role="group" aria-label="Sample processing lifecycle stages">
-              <button type="button" class="lifecycle-step-btn is-active" data-lifecycle-step="intake" aria-pressed="true">
-                <span class="mono-code" style="color:var(--turquoise-400);">01 // INTAKE</span>
-                <h3 style="margin-top:0.25rem;">Controlled Specimen Intake</h3>
-              </button>
-              <button type="button" class="lifecycle-step-btn" data-lifecycle-step="stabilize" aria-pressed="false">
-                <span class="mono-code" style="color:var(--turquoise-400);">02 // STABILIZATION</span>
-                <h3 style="margin-top:0.25rem;">Preparation &amp; Stabilization</h3>
-              </button>
-              <button type="button" class="lifecycle-step-btn" data-lifecycle-step="assay" aria-pressed="false">
-                <span class="mono-code" style="color:var(--turquoise-400);">03 // ANALYTICAL RUN</span>
-                <h3 style="margin-top:0.25rem;">Analytical Assay Execution</h3>
-              </button>
-              <button type="button" class="lifecycle-step-btn" data-lifecycle-step="archive" aria-pressed="false">
-                <span class="mono-code" style="color:var(--turquoise-400);">04 // BIOBANK</span>
-                <h3 style="margin-top:0.25rem;">Traceable Archive &amp; Review</h3>
-              </button>
+          <!-- Right Column Framed Scientific Photography matching Reference -->
+          <div class="sapho-workflow-photos">
+            <figure class="sapho-photo-frame" style="border-color:rgba(255,255,255,0.16);min-height:200px;">
+              <img src="assets/images/home-hero-microscopy.jpg" alt="Fluorescent confocal microscopy lens inspecting glowing cellular filaments" width="600" height="600" loading="lazy">
+            </figure>
+            <div style="background:var(--sapho-teal);border:1px solid rgba(255,255,255,0.14);border-radius:12px;padding:1.5rem;color:#ffffff;display:flex;flex-direction:column;justify-content:space-between;">
+              <div>
+                <span class="sapho-eyebrow sapho-eyebrow--on-dark" style="margin-bottom:0.6rem;">Chain of Custody</span>
+                <p style="font-size:0.9rem;line-height:1.55;color:rgba(235,244,245,0.8);margin:0;">
+                  Click any milestone along the workflow rail to update the active stage notes and 3D centrifuge state.
+                </p>
+              </div>
+              <a class="sapho-btn sapho-btn--outline-dark sapho-btn--compact" href="pages/facilities.html" style="align-self:flex-start;margin-top:1rem;">Facility Zoning</a>
             </div>
-            <p data-lifecycle-detail style="margin-top:1.35rem;color:var(--text-on-dark-muted);">
-              Samples receive unique barcoded specimen identifiers, species metadata, collection timestamp, and cold-chain temperature verification upon arrival.
-            </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 5: Animal Welfare Spotlight Arch -->
-    <section class="section-band band-sage" aria-labelledby="home-welfare-heading">
-      <div class="container welfare-arch-layout">
-        <div style="position:relative;" data-reveal="left">
-          <figure class="media-frame media-frame--arch" style="height:520px;margin:0;">
+    <!-- SECTION 06: Animal Welfare & Ethical Research Impact -->
+    <section class="sapho-welfare-section" aria-labelledby="home-welfare-heading">
+      <div class="sapho-container">
+        <div class="sapho-welfare-card" data-reveal>
+          <figure class="sapho-photo-frame" style="height:430px;">
             <img src="assets/images/home-welfare-canine.jpg" alt="Veterinary specialist gently performing a calm stethoscope wellness check on a white dog in a sunlit clinic room" width="720" height="960" loading="lazy">
           </figure>
-          <svg viewBox="0 0 260 64" width="240" height="60" style="position:absolute;bottom:-18px;right:-10px;background:var(--bg-elevated);padding:10px;border-radius:16px;border:1px solid var(--border-strong);box-shadow:var(--shadow-md);" aria-hidden="true">
-            <path d="M8 38 C 36 38, 42 14, 62 36 C 78 52, 92 16, 114 34 C 134 50, 148 22, 174 36 C 198 48, 218 28, 250 32" fill="none" stroke="#1ca86e" stroke-width="3" stroke-linecap="round"/>
-            <circle cx="114" cy="34" r="5" fill="#f45d48"/>
-          </svg>
-        </div>
 
-        <div data-reveal="right">
-          <span class="eyebrow eyebrow--green">Ethical Commitment</span>
-          <h2 id="home-welfare-heading" style="margin-bottom:1.15rem;">
-            Credible Science Begins With <span class="italic-accent">Dignified Animal Care</span>
-          </h2>
-          <p class="lead">
-            Scientific value and animal welfare are inseparable. VetLab embeds the 3Rs principles—Replacement, Reduction, and Refinement—directly into study design documentation and daily care scheduling.
-          </p>
-          <p style="color:var(--text-secondary);">
-            Every protocol workspace pairs non-invasive biometric wellness checks, environmental enrichment notes, and continuous veterinary supervision records so transparency remains verifiable throughout each project.
-          </p>
-          <div class="welfare-pillars-strip">
-            <div>
-              <span class="specimen-pill specimen-pill--green" style="margin-bottom:0.5rem;">01 // WELFARE FIRST</span>
-              <h4>Enrichment &amp; Low-Stress Care</h4>
-              <p style="font-size:var(--text-sm);color:var(--text-secondary);">Structured habitat standards and gentle handling protocols prioritized over convenience.</p>
+          <div>
+            <span class="sapho-eyebrow sapho-eyebrow--mint">Ethical Stewardship</span>
+            <h2 id="home-welfare-heading" style="font-size:clamp(1.85rem,1.3rem + 2vw,2.75rem);margin-bottom:1.1rem;">
+              Credible science begins<br>
+              <span class="sapho-muted">with dignified animal care.</span>
+            </h2>
+            <p class="sapho-overlap-copy">
+              Scientific rigor and animal welfare are inseparable. VetLab embeds the 3Rs principles—Replacement, Reduction, and Refinement—directly into study design documentation and daily care scheduling.
+            </p>
+            <p class="sapho-overlap-copy">
+              Every protocol workspace pairs non-invasive biometric wellness checks, environmental enrichment notes, and continuous veterinary supervision records so transparency remains verifiable throughout each project.
+            </p>
+
+            <div class="sapho-welfare-pillars">
+              <div>
+                <h4 style="font-size:0.95rem;margin-bottom:0.35rem;">Enrichment &amp; Low-Stress Care</h4>
+                <p style="font-size:0.86rem;color:var(--sapho-ink-muted);margin:0;">Structured habitat standards and gentle handling protocols prioritized over convenience.</p>
+              </div>
+              <div>
+                <h4 style="font-size:0.95rem;margin-bottom:0.35rem;">Transparent Study Governance</h4>
+                <p style="font-size:0.86rem;color:var(--sapho-ink-muted);margin:0;">Audit-ready protocol checklists supporting accountable institutional review.</p>
+              </div>
             </div>
-            <div>
-              <span class="specimen-pill specimen-pill--green" style="margin-bottom:0.5rem;">02 // OVERSIGHT</span>
-              <h4>Transparent Study Governance</h4>
-              <p style="font-size:var(--text-sm);color:var(--text-secondary);">Audit-ready protocol checklists supporting accountable institutional review.</p>
+
+            <div class="sapho-hero__ctas" style="margin-top:1.75rem;">
+              <a class="sapho-btn sapho-btn--mint" href="pages/animal-research.html">
+                Explore Welfare Standards
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+              <a class="sapho-btn sapho-btn--outline-light" href="pages/research-publications.html">Sample Publications</a>
             </div>
-          </div>
-          <div class="btn-group" style="margin-top:1.75rem;">
-            <a class="btn btn--primary" href="pages/animal-research.html">Explore Welfare Standards</a>
-            <a class="btn btn--ghost" href="pages/research-publications.html">Sample Publications Archive</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 6: Kinetic Architectural Gateway CTA -->
-    <section class="section-band home-cta-band" aria-labelledby="home-cta-heading">
-      <div class="container home-cta-grid">
-        <div data-reveal="left">
-          <span class="eyebrow eyebrow--coral">Collaboration &amp; Enquiries</span>
-          <h2 id="home-cta-heading" style="margin-bottom:1.1rem;">
-            Initiate a Veterinary Research or Laboratory Consultation
-          </h2>
-          <p class="lead" style="color:#c8dfe4;">
-            Explore VetLab's facility environment profiles, analytical workflow capabilities, or test our interactive enquiry portal.
-          </p>
-          <div class="btn-group" style="margin-top:1.75rem;">
-            <a class="btn btn--coral" href="pages/contact.html" data-magnetic>Open Enquiry Studio</a>
-            <a class="btn btn--ghost" href="pages/facilities.html">Inspect 3D Facilities</a>
+    <!-- SECTION 07: Final CTA -->
+    <section class="sapho-final-cta" aria-labelledby="home-cta-heading">
+      <div class="sapho-container">
+        <div class="sapho-cta-box" data-reveal>
+          <div class="sapho-cta-content">
+            <span class="sapho-eyebrow sapho-eyebrow--on-dark">Collaboration &amp; Enquiries</span>
+            <h2 id="home-cta-heading" style="font-size:clamp(1.85rem,1.3rem + 2.2vw,2.85rem);color:#ffffff;margin-bottom:1rem;">
+              Initiate a veterinary research<br>
+              <span class="sapho-muted--on-dark">or laboratory consultation.</span>
+            </h2>
+            <p style="font-size:0.95rem;line-height:1.62;color:rgba(235,244,245,0.8);max-width:46ch;margin:0 0 1.65rem;">
+              Explore VetLab's facility environment profiles, analytical workflow capabilities, or test our interactive enquiry portal.
+            </p>
+            <div class="sapho-hero__ctas">
+              <a class="sapho-btn sapho-btn--mint" href="pages/contact.html" data-magnetic>
+                Open Enquiry Studio
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+              <a class="sapho-btn sapho-btn--outline-dark" href="pages/facilities.html">Inspect 3D Facilities</a>
+            </div>
           </div>
+
+          <figure class="sapho-cta-visual" style="margin:0;">
+            <img src="assets/images/home-cta-glassware.jpg" alt="Precision borosilicate laboratory glassware arranged in a veterinary analytical bench" width="960" height="540" loading="lazy">
+          </figure>
         </div>
-        <figure class="media-frame" style="height:330px;margin:0;border:1px solid rgba(190,238,245,0.22);" data-reveal="right">
-          <img src="assets/images/home-cta-glassware.jpg" alt="Precision borosilicate laboratory flasks and volumetric pipettes illuminated with warm coral and electric cyan rim highlights" width="960" height="540" loading="lazy">
-        </figure>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <!-- SECTION 08: Minimal Cohesive Footer -->
+  <footer class="sapho-footer">
+    <div class="sapho-container">
+      <div class="sapho-footer__grid">
         <div>
-          <a class="brand-mark" href="index.html" style="color:#f4f9fa;">
-            <span class="brand-emblem" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/><circle cx="12" cy="15.5" r="1.5" fill="currentColor"/></svg>
+          <a class="sapho-brand" href="index.html" style="padding:0;margin-bottom:0.85rem;">
+            <span class="sapho-brand__mark" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/><circle cx="12" cy="15.5" r="1.4" fill="currentColor"/></svg>
             </span>
-            <span class="brand-text">
-              <span class="brand-name">VetLab</span>
-              <span class="brand-tag" style="color:#89aeb8;">Veterinary Research Systems</span>
-            </span>
+            <span class="sapho-brand__name">VetLab</span>
           </a>
-          <p class="footer-brand-desc">
+          <p style="font-size:0.86rem;line-height:1.6;color:#9eb3b6;max-width:36ch;margin:0;">
             Veterinary Research &amp; Animal Laboratory Management System designed for transparent specimen workflows, scientific collaboration, and animal welfare stewardship.
           </p>
         </div>
 
         <div>
-          <h3 class="footer-col-title">Research</h3>
-          <ul class="footer-links">
+          <h3 class="sapho-footer__title">Research</h3>
+          <ul class="sapho-footer__links">
             <li><a href="pages/about.html">About VetLab</a></li>
             <li><a href="pages/research-areas.html">Research Areas</a></li>
             <li><a href="pages/animal-research.html">Animal Research &amp; Welfare</a></li>
@@ -376,8 +466,8 @@
         </div>
 
         <div>
-          <h3 class="footer-col-title">Operations</h3>
-          <ul class="footer-links">
+          <h3 class="sapho-footer__title">Operations</h3>
+          <ul class="sapho-footer__links">
             <li><a href="pages/laboratory-services.html">Laboratory Services</a></li>
             <li><a href="pages/facilities.html">Facilities &amp; Infrastructure</a></li>
             <li><a href="pages/contact.html">Enquiry Studio</a></li>
@@ -385,14 +475,14 @@
         </div>
 
         <div>
-          <h3 class="footer-col-title">System Transparency</h3>
-          <div class="footer-note-box">
+          <h3 class="sapho-footer__title">System Transparency</h3>
+          <div class="sapho-footer__note">
             VetLab is presented as a client-side web experience. Sample archives, demonstration facility profiles, and interactive forms do not transmit live clinical bookings or assert unverified certifications.
           </div>
         </div>
       </div>
 
-      <div class="footer-bottom">
+      <div class="sapho-footer__bottom">
         <span>VetLab — Veterinary Research &amp; Animal Laboratory Management System</span>
         <span class="mono-code">HTML5 / CSS3 / ES6 / Native WebGL</span>
       </div>
@@ -423,5 +513,6 @@
   <script defer src="js/webgl/engine.js"></script>
   <script defer src="js/webgl/scenes.js"></script>
   <script defer src="js/pages/interactions.js"></script>
+  <script defer src="js/pages/home-wave.js"></script>
 </body>
 </html>
