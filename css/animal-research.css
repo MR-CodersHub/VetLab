@@ -1,0 +1,839 @@
+/* ==========================================================================
+   VetLab Animal Research & Welfare Page — SaphoBio-Aligned Editorial Identity
+   Scoped strictly to pages/animal-research.html (body.sapho-animal).
+   ========================================================================== */
+
+body.sapho-animal {
+  --sapho-teal: #12292e;
+  --sapho-teal-deep: #0b1b1f;
+  --sapho-teal-mid: #1a373d;
+  --sapho-mint: #c4ecc7;
+  --sapho-mint-hover: #b2e2b6;
+  --sapho-mint-ink: #0f2428;
+
+  --sapho-bg: #f4f6f5;
+  --sapho-surface: #ffffff;
+  --sapho-surface-alt: #f7f9f8;
+  --sapho-ink: #142326;
+  --sapho-ink-muted: #728285;
+  --sapho-ink-body: #3e4e50;
+  --sapho-border: #dde4e3;
+
+  --sapho-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --sapho-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  font-family: var(--sapho-sans);
+  background-color: var(--sapho-bg);
+  color: var(--sapho-ink);
+}
+
+[data-theme="dark"] body.sapho-animal {
+  --sapho-bg: #081518;
+  --sapho-surface: #0e2126;
+  --sapho-surface-alt: #12292e;
+  --sapho-ink: #eef4f4;
+  --sapho-ink-muted: #8ea5a9;
+  --sapho-ink-body: #c5d5d8;
+  --sapho-border: rgba(255, 255, 255, 0.13);
+}
+
+body.sapho-animal h1,
+body.sapho-animal h2,
+body.sapho-animal h3,
+body.sapho-animal h4 {
+  font-family: var(--sapho-sans);
+  font-weight: 300;
+  letter-spacing: -0.028em;
+  line-height: 1.09;
+}
+
+body.sapho-animal h3 {
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.22;
+}
+
+body.sapho-animal h4 {
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+body.sapho-animal::before {
+  display: none;
+}
+
+body.sapho-animal main {
+  padding-top: 0;
+}
+
+.sapho-container {
+  width: min(100% - clamp(2rem, 5vw, 5rem), 1320px);
+  margin-inline: auto;
+}
+
+.sapho-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--sapho-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--sapho-ink-muted);
+  margin-bottom: 0.9rem;
+}
+
+.sapho-eyebrow::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #8fa3a6;
+  flex-shrink: 0;
+}
+
+.sapho-eyebrow--mint::before {
+  background: #7ed188;
+}
+
+.sapho-eyebrow--on-dark {
+  color: rgba(255, 255, 255, 0.62);
+}
+
+.sapho-eyebrow--on-dark::before {
+  background: var(--sapho-mint);
+}
+
+.sapho-muted {
+  color: var(--sapho-ink-muted);
+}
+
+.sapho-muted--on-dark {
+  color: rgba(255, 255, 255, 0.54);
+}
+
+/* Shared Buttons */
+.sapho-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.76rem 1.25rem;
+  border-radius: 6px;
+  font-family: var(--sapho-mono);
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background-color 200ms ease, border-color 200ms ease, transform 220ms ease, color 200ms ease;
+}
+
+.sapho-btn:hover {
+  transform: translateY(-1px);
+}
+
+.sapho-btn--mint {
+  background-color: var(--sapho-mint);
+  color: var(--sapho-mint-ink);
+}
+
+.sapho-btn--mint:hover {
+  background-color: var(--sapho-mint-hover);
+}
+
+.sapho-btn--dark {
+  background-color: var(--sapho-teal);
+  color: #ffffff;
+}
+
+.sapho-btn--dark:hover {
+  background-color: var(--sapho-teal-mid);
+}
+
+.sapho-btn--outline-dark {
+  background-color: transparent;
+  border-color: rgba(255, 255, 255, 0.28);
+  color: #ffffff;
+}
+
+.sapho-btn--outline-dark:hover {
+  border-color: rgba(255, 255, 255, 0.65);
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+.sapho-btn--outline-light {
+  background-color: transparent;
+  border-color: var(--sapho-border);
+  color: var(--sapho-ink);
+}
+
+.sapho-btn--outline-light:hover {
+  border-color: var(--sapho-ink);
+}
+
+.sapho-btn--compact {
+  padding: 0.56rem 0.95rem;
+  font-size: 0.69rem;
+}
+
+[data-theme="dark"] body.sapho-animal .sapho-btn--dark {
+  background-color: var(--sapho-mint);
+  color: var(--sapho-mint-ink);
+}
+
+/* Brand Header & Fixed Nav Panel */
+.sapho-topbar {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.sapho-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 1.35rem 0 0 clamp(1.4rem, 3.8vw, 3.2rem);
+  color: #ffffff;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.sapho-brand__mark {
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 7px;
+  background: rgba(196, 236, 199, 0.14);
+  border: 1px solid rgba(196, 236, 199, 0.34);
+  color: var(--sapho-mint);
+}
+
+.sapho-brand__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+  gap: 0.16rem;
+}
+
+.sapho-brand__name {
+  font-size: 1.14rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.sapho-brand__tag {
+  font-family: var(--sapho-mono);
+  font-size: 0.58rem;
+  font-weight: 500;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.64);
+}
+
+.sapho-nav-panel {
+  position: fixed;
+  top: clamp(0.6rem, 1.4vw, 1.15rem);
+  right: clamp(0.6rem, 1.4vw, 1.15rem);
+  z-index: 900;
+  background: var(--sapho-surface);
+  color: var(--sapho-ink);
+  border-top-right-radius: 13px;
+  border-bottom-left-radius: 14px;
+  border: 1px solid transparent;
+  padding: 0.68rem 0.95rem 0.68rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 10px 30px rgba(7, 20, 23, 0.16);
+  transition: border-radius 240ms ease, border-color 240ms ease, box-shadow 240ms ease;
+}
+
+.sapho-nav-panel.is-scrolled {
+  border-radius: 12px;
+  border-color: var(--sapho-border);
+  box-shadow: 0 14px 36px rgba(7, 20, 23, 0.14);
+}
+
+.sapho-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.sapho-nav-links .nav-link {
+  font-family: var(--sapho-mono);
+  font-size: 0.69rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.42rem 0.56rem;
+  border-radius: 5px;
+  color: var(--sapho-ink-body);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.sapho-nav-links .nav-link:hover {
+  color: var(--sapho-ink);
+  background: rgba(18, 41, 46, 0.06);
+}
+
+.sapho-nav-links .nav-link[aria-current="page"] {
+  color: var(--sapho-ink);
+  font-weight: 700;
+  background: rgba(196, 236, 199, 0.38);
+}
+
+.sapho-nav-links .nav-link[aria-current="page"]::after {
+  display: none;
+}
+
+.sapho-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.sapho-theme-icon-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 6px;
+  border: 1px solid var(--sapho-border);
+  background: transparent;
+  color: var(--sapho-ink);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+body.sapho-animal .mobile-drawer {
+  inset: 0;
+  padding-top: 5.5rem;
+}
+
+.sapho-photo-frame {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--sapho-border);
+  background: var(--sapho-surface-alt);
+  margin: 0;
+}
+
+.sapho-photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.sapho-tag {
+  font-family: var(--sapho-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.32rem 0.68rem;
+  border-radius: 5px;
+  background: var(--sapho-surface-alt);
+  border: 1px solid var(--sapho-border);
+  color: var(--sapho-ink-body);
+  display: inline-block;
+}
+
+/* ==========================================================================
+   SECTION 01: Compassionate Veterinary Stewardship Hero
+   ========================================================================== */
+
+.ar-hero-wrap {
+  padding: clamp(0.6rem, 1.4vw, 1.15rem);
+  background-color: var(--sapho-bg);
+}
+
+.ar-hero {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  background: radial-gradient(110% 95% at 78% 22%, #1d3d43 0%, #12292e 56%, #0b1b1f 100%);
+  color: #ffffff;
+}
+
+.ar-hero__layout {
+  padding: clamp(2.8rem, 5.5vw, 4.75rem) clamp(1.4rem, 3.8vw, 3.2rem) clamp(2.75rem, 5vw, 4.5rem);
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: clamp(2rem, 4.5vw, 4.25rem);
+  align-items: center;
+}
+
+.ar-hero__title {
+  font-size: clamp(2.4rem, 1.55rem + 3.4vw, 4.1rem);
+  color: #ffffff;
+  margin-bottom: 1.25rem;
+}
+
+.ar-hero__lead {
+  font-size: 1rem;
+  line-height: 1.68;
+  color: rgba(235, 244, 245, 0.84);
+  max-width: 54ch;
+  margin-bottom: 1.75rem;
+}
+
+.ar-hero__meta-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  padding-block: 1.15rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  margin-bottom: 1.75rem;
+}
+
+.ar-hero__meta-k {
+  display: block;
+  font-family: var(--sapho-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sapho-mint);
+  margin-bottom: 0.28rem;
+}
+
+.ar-hero__meta-v {
+  display: block;
+  font-size: 0.84rem;
+  color: rgba(255, 255, 255, 0.88);
+  line-height: 1.4;
+}
+
+.ar-hero__portrait-box {
+  position: relative;
+}
+
+.ar-hero__portrait {
+  height: clamp(340px, 42vw, 480px);
+  border-radius: 220px 220px 14px 14px;
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+.ar-hero__badge {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  background: var(--sapho-mint);
+  color: var(--sapho-mint-ink);
+  font-family: var(--sapho-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.55rem 0.9rem;
+  border-radius: 6px;
+  box-shadow: 0 12px 28px rgba(7, 20, 23, 0.3);
+}
+
+/* ==========================================================================
+   SECTION 02: Non-Invasive Research & 3D Physiological Harmony Stage
+   ========================================================================== */
+
+.ar-model-section {
+  padding-block: clamp(2.5rem, 4.5vw, 4.25rem);
+}
+
+.ar-model-shell {
+  background: var(--sapho-surface);
+  border: 1px solid var(--sapho-border);
+  border-radius: 16px;
+  padding: clamp(1.75rem, 3.6vw, 3.25rem);
+  display: grid;
+  grid-template-columns: 0.88fr 1.12fr;
+  gap: clamp(2rem, 4vw, 3.5rem);
+  align-items: center;
+}
+
+.ar-discipline-list {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--sapho-border);
+}
+
+.ar-discipline-item {
+  display: grid;
+  grid-template-columns: 2.2rem 1fr;
+  gap: 0.75rem;
+  align-items: start;
+}
+
+.ar-discipline-num {
+  font-family: var(--sapho-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--sapho-teal);
+  background: rgba(196, 236, 199, 0.45);
+  border-radius: 4px;
+  padding: 0.24rem 0;
+  text-align: center;
+}
+
+[data-theme="dark"] body.sapho-animal .ar-discipline-num {
+  color: var(--sapho-mint);
+  background: rgba(196, 236, 199, 0.14);
+}
+
+.ar-model-stage {
+  position: relative;
+  min-height: 450px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: radial-gradient(circle at 38% 30%, #1d3c43 0%, #0b1b1f 85%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.ar-model-stage .webgl-mode-btn.is-active {
+  background: var(--sapho-mint);
+  color: var(--sapho-mint-ink);
+}
+
+/* ==========================================================================
+   SECTION 03: Interactive 3Rs Ethical Workbench (Deep Teal Composition)
+   ========================================================================== */
+
+.ar-triad-section {
+  padding-block: clamp(1rem, 2vw, 2rem) clamp(2.5rem, 4.5vw, 4.25rem);
+}
+
+.ar-triad-card {
+  background: var(--sapho-teal);
+  color: #ffffff;
+  border-radius: 16px;
+  padding: clamp(1.85rem, 4vw, 3.5rem);
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: clamp(2rem, 4.5vw, 4rem);
+  align-items: center;
+}
+
+.ar-triad-visual {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.35rem;
+  padding: 1.5rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.ar-triad-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.ar-triad-btn {
+  padding: 0.56rem 0.95rem;
+  border-radius: 6px;
+  font-family: var(--sapho-mono);
+  font-size: 0.71rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: transparent;
+  color: rgba(255, 255, 255, 0.85);
+  cursor: pointer;
+  transition: all 180ms ease;
+}
+
+.ar-triad-btn:hover {
+  border-color: var(--sapho-mint);
+}
+
+.ar-triad-btn[aria-pressed="true"] {
+  background: var(--sapho-mint);
+  border-color: var(--sapho-mint);
+  color: var(--sapho-mint-ink);
+  font-weight: 500;
+}
+
+.ar-triad-photo {
+  height: 245px;
+  border-color: rgba(255, 255, 255, 0.16);
+  margin-top: 1.45rem;
+}
+
+/* ==========================================================================
+   SECTION 04: Multi-Stage Protocol Governance (Vertical Tabs + Panel)
+   ========================================================================== */
+
+.ar-gov-section {
+  padding-block: 0 clamp(2.5rem, 4.5vw, 4.25rem);
+}
+
+.ar-gov-wrap {
+  background: var(--sapho-surface);
+  border: 1px solid var(--sapho-border);
+  border-radius: 16px;
+  padding: clamp(1.75rem, 3.6vw, 3.25rem);
+}
+
+.ar-gov-grid {
+  display: grid;
+  grid-template-columns: 0.78fr 1.22fr;
+  gap: clamp(1.5rem, 3.5vw, 3rem);
+  align-items: start;
+}
+
+.ar-gov-tablist {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.ar-gov-tab {
+  width: 100%;
+  text-align: left;
+  padding: 1rem 1.15rem;
+  border-radius: 10px;
+  border: 1px solid var(--sapho-border);
+  background: var(--sapho-surface-alt);
+  color: var(--sapho-ink);
+  cursor: pointer;
+  transition: all 180ms ease;
+}
+
+.ar-gov-tab:hover {
+  border-color: var(--sapho-teal);
+}
+
+.ar-gov-tab[aria-selected="true"] {
+  background: var(--sapho-teal);
+  border-color: var(--sapho-teal);
+  color: #ffffff;
+}
+
+[data-theme="dark"] body.sapho-animal .ar-gov-tab[aria-selected="true"] {
+  background: var(--sapho-mint);
+  border-color: var(--sapho-mint);
+  color: var(--sapho-mint-ink);
+}
+
+.ar-gov-tab__code {
+  display: block;
+  font-family: var(--sapho-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sapho-ink-muted);
+  margin-bottom: 0.28rem;
+}
+
+.ar-gov-tab[aria-selected="true"] .ar-gov-tab__code {
+  color: var(--sapho-mint);
+}
+
+[data-theme="dark"] body.sapho-animal .ar-gov-tab[aria-selected="true"] .ar-gov-tab__code {
+  color: var(--sapho-mint-ink);
+  opacity: 0.8;
+}
+
+.ar-gov-stage-panel {
+  background: var(--sapho-surface-alt);
+  border: 1px solid var(--sapho-border);
+  border-radius: 12px;
+  padding: clamp(1.65rem, 3vw, 2.5rem);
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.35rem;
+}
+
+.ar-gov-tabpanel[hidden] {
+  display: none;
+}
+
+/* ==========================================================================
+   SECTION 05: Responsible Animal Care & Stewardship Impact Split
+   ========================================================================== */
+
+.ar-care-section {
+  padding-block: 0 clamp(2.5rem, 4.5vw, 4.25rem);
+}
+
+.ar-care-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(1.5rem, 3.5vw, 3rem);
+  align-items: stretch;
+}
+
+.ar-care-content {
+  background: var(--sapho-surface);
+  border: 1px solid var(--sapho-border);
+  border-radius: 16px;
+  padding: clamp(1.75rem, 3.4vw, 3rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.ar-care-pillars {
+  display: grid;
+  gap: 1rem;
+  border-top: 1px solid var(--sapho-border);
+  padding-top: 1.25rem;
+}
+
+.ar-care-pillar {
+  padding-bottom: 0.95rem;
+  border-bottom: 1px solid var(--sapho-border);
+}
+
+.ar-care-pillar:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.ar-care-media-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.ar-care-photo {
+  flex: 1 1 auto;
+  min-height: 310px;
+}
+
+.ar-impact-note {
+  background: var(--sapho-surface);
+  border: 1px solid var(--sapho-border);
+  border-left: 3px solid #7ed188;
+  border-radius: 10px;
+  padding: 1.2rem 1.35rem;
+}
+
+/* ==========================================================================
+   SECTION 06: Oversight Charter & Closing CTA + Footer
+   ========================================================================== */
+
+.ar-cta-section {
+  padding: 0 0 clamp(2.5rem, 4.5vw, 4rem);
+}
+
+.ar-cta-banner {
+  background: linear-gradient(125deg, #10252a 0%, #153137 65%, #0e2226 100%);
+  color: #ffffff;
+  border-radius: 14px;
+  padding: clamp(2rem, 4.2vw, 3.5rem);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+}
+
+.sapho-footer {
+  background: var(--sapho-teal-deep);
+  color: #d6e2e4;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-block: clamp(3rem, 5vw, 4.25rem) 2rem;
+}
+
+.sapho-footer__grid {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr 1fr 1.1fr;
+  gap: 2.5rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sapho-footer__title {
+  font-family: var(--sapho-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--sapho-mint);
+  margin: 0 0 0.9rem;
+}
+
+.sapho-footer__links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.sapho-footer__links a {
+  font-size: 0.88rem;
+  color: #c6d6d8;
+  text-decoration: none;
+}
+
+.sapho-footer__links a:hover {
+  color: var(--sapho-mint);
+}
+
+.sapho-footer__note {
+  padding: 1rem 1.1rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 0.81rem;
+  line-height: 1.55;
+  color: #9db2b5;
+}
+
+.sapho-footer__bottom {
+  padding-top: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.78rem;
+  color: #849a9e;
+}
+
+/* Responsive */
+@media (max-width: 1180px) {
+  .sapho-nav-links,
+  .sapho-nav-actions .sapho-btn {
+    display: none;
+  }
+
+  .sapho-nav-actions .mobile-menu-btn {
+    display: grid;
+  }
+}
+
+@media (max-width: 980px) {
+  .ar-hero__layout,
+  .ar-model-shell,
+  .ar-triad-card,
+  .ar-gov-grid,
+  .ar-care-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sapho-footer__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .ar-hero__meta-row,
+  .sapho-footer__grid {
+    grid-template-columns: 1fr;
+  }
+}
