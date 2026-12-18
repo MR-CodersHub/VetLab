@@ -50,8 +50,33 @@
     <p class="mono-code" style="color:var(--text-on-dark-muted);">VetLab // Veterinary Research &amp; Animal Laboratory Management System</p>
   </div>
 
+  <div class="sapho-nav-panel">
+    <nav class="sapho-nav-links" aria-label="Primary navigation">
+      <a class="nav-link" href="index.html" aria-current="page">Home</a>
+      <a class="nav-link" href="pages/about.html">About</a>
+      <a class="nav-link" href="pages/research-areas.html">Research</a>
+      <a class="nav-link" href="pages/laboratory-services.html">Services</a>
+      <a class="nav-link" href="pages/animal-research.html">Welfare</a>
+      <a class="nav-link" href="pages/research-publications.html">Publications</a>
+      <a class="nav-link" href="pages/facilities.html">Facilities</a>
+    </nav>
+
+    <div class="sapho-nav-actions">
+      <a class="sapho-btn sapho-btn--outline-light sapho-btn--compact" href="pages/contact.html">Contact</a>
+      <a class="sapho-btn sapho-btn--dark sapho-btn--compact" href="pages/laboratory-services.html">Lab Services</a>
+      <button class="sapho-theme-icon-btn" type="button" data-theme-toggle aria-label="Toggle dark and light theme" aria-pressed="false" title="Toggle theme">
+        <svg class="theme-icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="theme-icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        <span class="theme-label-text sr-only">Dark Mode</span>
+      </button>
+      <button class="mobile-menu-btn" type="button" data-mobile-menu-toggle aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+
   <main id="main-content">
-    <!-- SECTION 01: Dark Teal Hero + Floating White Navigation Panel + WebGL Particle Wave -->
+    <!-- SECTION 01: Dark Teal Hero + WebGL Particle Wave -->
     <section class="sapho-hero-wrap" aria-label="VetLab Introduction">
       <div class="sapho-hero">
         <div class="sapho-hero__canvas-layer">
@@ -66,33 +91,11 @@
                 <circle cx="12" cy="15.5" r="1.4" fill="currentColor"/>
               </svg>
             </span>
-            <span class="sapho-brand__name">VetLab</span>
+            <span class="sapho-brand__text">
+              <span class="sapho-brand__name">VetLab</span>
+              <span class="sapho-brand__tag">Research Systems</span>
+            </span>
           </a>
-
-          <div class="sapho-nav-panel">
-            <nav class="sapho-nav-links" aria-label="Primary navigation">
-              <a class="nav-link" href="index.html" aria-current="page">Home</a>
-              <a class="nav-link" href="pages/about.html">About</a>
-              <a class="nav-link" href="pages/research-areas.html">Research</a>
-              <a class="nav-link" href="pages/laboratory-services.html">Services</a>
-              <a class="nav-link" href="pages/animal-research.html">Welfare</a>
-              <a class="nav-link" href="pages/research-publications.html">Publications</a>
-              <a class="nav-link" href="pages/facilities.html">Facilities</a>
-            </nav>
-
-            <div class="sapho-nav-actions">
-              <a class="sapho-btn sapho-btn--outline-light sapho-btn--compact" href="pages/contact.html">Contact</a>
-              <a class="sapho-btn sapho-btn--dark sapho-btn--compact" href="pages/laboratory-services.html">Lab Services</a>
-              <button class="sapho-theme-icon-btn" type="button" data-theme-toggle aria-label="Toggle dark and light theme" aria-pressed="false" title="Toggle theme">
-                <svg class="theme-icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-                <svg class="theme-icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
-                <span class="theme-label-text sr-only">Dark Mode</span>
-              </button>
-              <button class="mobile-menu-btn" type="button" data-mobile-menu-toggle aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-              </button>
-            </div>
-          </div>
         </header>
 
         <div class="sapho-hero__body">
@@ -448,7 +451,10 @@
             <span class="sapho-brand__mark" aria-hidden="true">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/><circle cx="12" cy="15.5" r="1.4" fill="currentColor"/></svg>
             </span>
-            <span class="sapho-brand__name">VetLab</span>
+            <span class="sapho-brand__text">
+              <span class="sapho-brand__name">VetLab</span>
+              <span class="sapho-brand__tag">Veterinary Research Systems</span>
+            </span>
           </a>
           <p style="font-size:0.86rem;line-height:1.6;color:#9eb3b6;max-width:36ch;margin:0;">
             Veterinary Research &amp; Animal Laboratory Management System designed for transparent specimen workflows, scientific collaboration, and animal welfare stewardship.

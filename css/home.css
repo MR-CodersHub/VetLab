@@ -217,21 +217,20 @@ body.sapho-home main {
   height: 100%;
 }
 
-/* Top Bar inside Dark Hero with Floating White Navigation Panel */
+/* Top Brand Bar (scrolls naturally inside Hero) + Fixed Floating White Nav Capsule */
 .sapho-topbar {
   position: relative;
   z-index: 10;
   display: flex;
   align-items: flex-start;
-  justify-content: space-between;
-  gap: 1.5rem;
+  justify-content: flex-start;
 }
 
 .sapho-brand {
   display: inline-flex;
   align-items: center;
   gap: 0.65rem;
-  padding: 1.45rem 0 0 clamp(1.4rem, 3.8vw, 3.2rem);
+  padding: 1.35rem 0 0 clamp(1.4rem, 3.8vw, 3.2rem);
   color: #ffffff;
   text-decoration: none;
   flex-shrink: 0;
@@ -248,22 +247,56 @@ body.sapho-home main {
   color: var(--sapho-mint);
 }
 
+.sapho-brand__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+  gap: 0.16rem;
+}
+
 .sapho-brand__name {
-  font-size: 1.18rem;
+  font-size: 1.14rem;
   font-weight: 500;
   letter-spacing: -0.02em;
 }
 
-/* White Top-Right Nav Dock matching SaphoBio Screenshot */
+.sapho-brand__tag {
+  font-family: var(--sapho-mono);
+  font-size: 0.58rem;
+  font-weight: 500;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.64);
+}
+
+/* Fixed Compact White Nav Panel matching SaphoBio Screenshot */
 .sapho-nav-panel {
+  position: fixed;
+  top: clamp(0.6rem, 1.4vw, 1.15rem);
+  right: clamp(0.6rem, 1.4vw, 1.15rem);
+  z-index: 900;
   background: var(--sapho-surface);
   color: var(--sapho-ink);
+  border-top-right-radius: 13px;
   border-bottom-left-radius: 14px;
-  padding: 0.72rem 1rem 0.72rem 1.35rem;
+  border: 1px solid transparent;
+  padding: 0.68rem 0.95rem 0.68rem 1.25rem;
   display: flex;
   align-items: center;
-  gap: 1.1rem;
+  gap: 1rem;
   box-shadow: 0 10px 30px rgba(7, 20, 23, 0.16);
+  transition: border-radius 240ms ease, border-color 240ms ease, box-shadow 240ms ease;
+}
+
+.sapho-nav-panel.is-scrolled {
+  border-radius: 12px;
+  border-color: var(--sapho-border);
+  box-shadow: 0 14px 36px rgba(7, 20, 23, 0.14);
+}
+
+body.sapho-home .mobile-drawer {
+  inset: 0;
+  padding-top: 5.5rem;
 }
 
 .sapho-nav-links {

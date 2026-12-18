@@ -221,9 +221,20 @@
     });
   };
 
+  const initStickyNavPanel = () => {
+    const navPanel = document.querySelector('.sapho-nav-panel');
+    if (!navPanel) return;
+    const sync = () => {
+      navPanel.classList.toggle('is-scrolled', window.scrollY > 24);
+    };
+    window.addEventListener('scroll', sync, { passive: true });
+    sync();
+  };
+
   const boot = () => {
     initHeroWave();
     initWorkflowRail();
+    initStickyNavPanel();
   };
 
   if (document.readyState === 'loading') {
