@@ -1,0 +1,751 @@
+/* ==========================================================================
+   VetLab Laboratory Services Page — SaphoBio-Aligned Editorial Identity
+   Scoped strictly to pages/laboratory-services.html (body.sapho-services).
+   ========================================================================== */
+
+body.sapho-services {
+  --sapho-teal: #12292e;
+  --sapho-teal-deep: #0b1b1f;
+  --sapho-teal-mid: #1a373d;
+  --sapho-mint: #c4ecc7;
+  --sapho-mint-hover: #b2e2b6;
+  --sapho-mint-ink: #0f2428;
+
+  --sapho-bg: #f4f6f5;
+  --sapho-surface: #ffffff;
+  --sapho-surface-alt: #f7f9f8;
+  --sapho-ink: #142326;
+  --sapho-ink-muted: #728285;
+  --sapho-ink-body: #3e4e50;
+  --sapho-border: #dde4e3;
+
+  --sapho-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --sapho-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  font-family: var(--sapho-sans);
+  background-color: var(--sapho-bg);
+  color: var(--sapho-ink);
+}
+
+[data-theme="dark"] body.sapho-services {
+  --sapho-bg: #081518;
+  --sapho-surface: #0e2126;
+  --sapho-surface-alt: #12292e;
+  --sapho-ink: #eef4f4;
+  --sapho-ink-muted: #8ea5a9;
+  --sapho-ink-body: #c5d5d8;
+  --sapho-border: rgba(255, 255, 255, 0.13);
+}
+
+body.sapho-services h1,
+body.sapho-services h2,
+body.sapho-services h3,
+body.sapho-services h4 {
+  font-family: var(--sapho-sans);
+  font-weight: 300;
+  letter-spacing: -0.028em;
+  line-height: 1.09;
+}
+
+body.sapho-services h3 {
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.22;
+}
+
+body.sapho-services h4 {
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+body.sapho-services::before {
+  display: none;
+}
+
+body.sapho-services main {
+  padding-top: 0;
+}
+
+.sapho-container {
+  width: min(100% - clamp(2rem, 5vw, 5rem), 1320px);
+  margin-inline: auto;
+}
+
+.sapho-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--sapho-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--sapho-ink-muted);
+  margin-bottom: 0.9rem;
+}
+
+.sapho-eyebrow::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #8fa3a6;
+  flex-shrink: 0;
+}
+
+.sapho-eyebrow--mint::before {
+  background: #7ed188;
+}
+
+.sapho-eyebrow--on-dark {
+  color: rgba(255, 255, 255, 0.62);
+}
+
+.sapho-eyebrow--on-dark::before {
+  background: var(--sapho-mint);
+}
+
+.sapho-muted {
+  color: var(--sapho-ink-muted);
+}
+
+.sapho-muted--on-dark {
+  color: rgba(255, 255, 255, 0.54);
+}
+
+/* Shared Buttons */
+.sapho-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.76rem 1.25rem;
+  border-radius: 6px;
+  font-family: var(--sapho-mono);
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background-color 200ms ease, border-color 200ms ease, transform 220ms ease, color 200ms ease;
+}
+
+.sapho-btn:hover {
+  transform: translateY(-1px);
+}
+
+.sapho-btn--mint {
+  background-color: var(--sapho-mint);
+  color: var(--sapho-mint-ink);
+}
+
+.sapho-btn--mint:hover {
+  background-color: var(--sapho-mint-hover);
+}
+
+.sapho-btn--dark {
+  background-color: var(--sapho-teal);
+  color: #ffffff;
+}
+
+.sapho-btn--dark:hover {
+  background-color: var(--sapho-teal-mid);
+}
+
+.sapho-btn--outline-dark {
+  background-color: transparent;
+  border-color: rgba(255, 255, 255, 0.28);
+  color: #ffffff;
+}
+
+.sapho-btn--outline-dark:hover {
+  border-color: rgba(255, 255, 255, 0.65);
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+.sapho-btn--outline-light {
+  background-color: transparent;
+  border-color: var(--sapho-border);
+  color: var(--sapho-ink);
+}
+
+.sapho-btn--outline-light:hover {
+  border-color: var(--sapho-ink);
+}
+
+.sapho-btn--compact {
+  padding: 0.56rem 0.95rem;
+  font-size: 0.69rem;
+}
+
+[data-theme="dark"] body.sapho-services .sapho-btn--dark {
+  background-color: var(--sapho-mint);
+  color: var(--sapho-mint-ink);
+}
+
+/* Shared Brand Header & Fixed Right Nav Panel */
+.sapho-topbar {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.sapho-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 1.35rem 0 0 clamp(1.4rem, 3.8vw, 3.2rem);
+  color: #ffffff;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.sapho-brand__mark {
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 7px;
+  background: rgba(196, 236, 199, 0.14);
+  border: 1px solid rgba(196, 236, 199, 0.34);
+  color: var(--sapho-mint);
+}
+
+.sapho-brand__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+  gap: 0.16rem;
+}
+
+.sapho-brand__name {
+  font-size: 1.14rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.sapho-brand__tag {
+  font-family: var(--sapho-mono);
+  font-size: 0.58rem;
+  font-weight: 500;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.64);
+}
+
+.sapho-nav-panel {
+  position: fixed;
+  top: clamp(0.6rem, 1.4vw, 1.15rem);
+  right: clamp(0.6rem, 1.4vw, 1.15rem);
+  z-index: 900;
+  background: var(--sapho-surface);
+  color: var(--sapho-ink);
+  border-top-right-radius: 13px;
+  border-bottom-left-radius: 14px;
+  border: 1px solid transparent;
+  padding: 0.68rem 0.95rem 0.68rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 10px 30px rgba(7, 20, 23, 0.16);
+  transition: border-radius 240ms ease, border-color 240ms ease, box-shadow 240ms ease;
+}
+
+.sapho-nav-panel.is-scrolled {
+  border-radius: 12px;
+  border-color: var(--sapho-border);
+  box-shadow: 0 14px 36px rgba(7, 20, 23, 0.14);
+}
+
+.sapho-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.sapho-nav-links .nav-link {
+  font-family: var(--sapho-mono);
+  font-size: 0.69rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.42rem 0.56rem;
+  border-radius: 5px;
+  color: var(--sapho-ink-body);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.sapho-nav-links .nav-link:hover {
+  color: var(--sapho-ink);
+  background: rgba(18, 41, 46, 0.06);
+}
+
+.sapho-nav-links .nav-link[aria-current="page"] {
+  color: var(--sapho-ink);
+  font-weight: 700;
+  background: rgba(196, 236, 199, 0.38);
+}
+
+.sapho-nav-links .nav-link[aria-current="page"]::after {
+  display: none;
+}
+
+.sapho-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.sapho-theme-icon-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 6px;
+  border: 1px solid var(--sapho-border);
+  background: transparent;
+  color: var(--sapho-ink);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+body.sapho-services .mobile-drawer {
+  inset: 0;
+  padding-top: 5.5rem;
+}
+
+.sapho-photo-frame {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--sapho-border);
+  background: var(--sapho-surface-alt);
+  margin: 0;
+}
+
+.sapho-photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.sapho-tag {
+  font-family: var(--sapho-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.32rem 0.68rem;
+  border-radius: 5px;
+  background: var(--sapho-surface-alt);
+  border: 1px solid var(--sapho-border);
+  color: var(--sapho-ink-body);
+  display: inline-block;
+}
+
+/* ==========================================================================
+   SECTION 01: Hero (Wide Headline + 3-Part Analytical Summary Strip)
+   ========================================================================== */
+
+.ls-hero-wrap {
+  padding: clamp(0.6rem, 1.4vw, 1.15rem);
+  background-color: var(--sapho-bg);
+}
+
+.ls-hero {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  background: radial-gradient(110% 95% at 72% 18%, #1d3c43 0%, #12292e 55%, #0c1d21 100%);
+  color: #ffffff;
+}
+
+.ls-hero__inner {
+  padding: clamp(2.8rem, 5.5vw, 4.75rem) clamp(1.4rem, 3.8vw, 3.2rem) clamp(2.6rem, 5vw, 4rem);
+  display: grid;
+  gap: clamp(2rem, 4vw, 3.5rem);
+}
+
+.ls-hero__headline {
+  font-size: clamp(2.35rem, 1.5rem + 3.5vw, 4.15rem);
+  max-width: 18ch;
+  color: #ffffff;
+  margin: 0;
+}
+
+.ls-hero__bottom {
+  display: grid;
+  grid-template-columns: 1fr 0.72fr 1.05fr;
+  gap: clamp(1.5rem, 3.5vw, 3rem);
+  align-items: end;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.ls-hero__meta-col {
+  display: grid;
+  gap: 0.7rem;
+  padding-left: 1.5rem;
+  border-left: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.ls-hero__meta-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-family: var(--sapho-mono);
+  font-size: 0.7rem;
+  color: rgba(235, 244, 245, 0.76);
+}
+
+/* ==========================================================================
+   SECTION 02: Laboratory Service Overview (4-Row Architectural Ledger)
+   ========================================================================== */
+
+.ls-overview-section {
+  padding-block: clamp(2.5rem, 4.5vw, 4.25rem);
+}
+
+.ls-overview-card {
+  background: var(--sapho-surface);
+  border: 1px solid var(--sapho-border);
+  border-radius: 16px;
+  padding: clamp(1.75rem, 3.6vw, 3.25rem);
+}
+
+.ls-overview-top {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: clamp(1.75rem, 4vw, 3.5rem);
+  align-items: center;
+  margin-bottom: 2.25rem;
+}
+
+.ls-ledger {
+  border-top: 1px solid var(--sapho-border);
+}
+
+.ls-ledger-row {
+  display: grid;
+  grid-template-columns: 90px 1.1fr 1.4fr auto;
+  gap: 1.5rem;
+  align-items: center;
+  padding-block: 1.45rem;
+  border-bottom: 1px solid var(--sapho-border);
+}
+
+.ls-ledger-num {
+  font-family: var(--sapho-mono);
+  font-size: 0.78rem;
+  color: var(--sapho-ink-muted);
+}
+
+/* ==========================================================================
+   SECTION 03: Laboratory Processes & Investigations
+   ========================================================================== */
+
+.ls-process-section {
+  padding-block: clamp(2rem, 4vw, 3.75rem);
+}
+
+.ls-pipeline-strip {
+  background: var(--sapho-surface);
+  border: 1px solid var(--sapho-border);
+  border-radius: 16px;
+  padding: clamp(1.75rem, 3.5vw, 3rem);
+  margin-bottom: 1.5rem;
+}
+
+.ls-pipeline-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.4rem;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--sapho-border);
+}
+
+.ls-step-dot {
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--sapho-mint);
+  color: var(--sapho-mint-ink);
+  font-family: var(--sapho-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  margin-bottom: 0.55rem;
+}
+
+.ls-inv-split {
+  background: var(--sapho-surface);
+  border: 1px solid var(--sapho-border);
+  border-radius: 16px;
+  padding: clamp(1.75rem, 3.5vw, 3rem);
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: clamp(2rem, 4.5vw, 4rem);
+  align-items: start;
+}
+
+body.sapho-services .accordion-item {
+  border-bottom: 1px solid var(--sapho-border);
+}
+
+body.sapho-services .accordion-trigger {
+  font-family: var(--sapho-sans);
+  font-weight: 400;
+  font-size: clamp(1.06rem, 1.3vw, 1.24rem);
+  color: var(--sapho-ink);
+}
+
+body.sapho-services .accordion-icon {
+  border-color: var(--sapho-border);
+}
+
+body.sapho-services .accordion-trigger[aria-expanded="true"] .accordion-icon {
+  background: var(--sapho-mint);
+  border-color: var(--sapho-mint-ink);
+  color: var(--sapho-mint-ink);
+}
+
+/* ==========================================================================
+   SECTION 04: Equipment & Scientific Capabilities (3D Optical Chamber)
+   ========================================================================== */
+
+.ls-cap-section {
+  padding-block: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.ls-cap-box {
+  background: var(--sapho-teal);
+  color: #ffffff;
+  border-radius: 16px;
+  padding: clamp(1.75rem, 3.8vw, 3.25rem);
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: clamp(1.75rem, 4vw, 3.5rem);
+  align-items: stretch;
+}
+
+.ls-cap-stage {
+  position: relative;
+  min-height: 430px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: radial-gradient(circle at 35% 30%, #1d3c43 0%, #0b1b1f 85%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.ls-cap-stage .webgl-mode-btn.is-active {
+  background: var(--sapho-mint);
+  color: var(--sapho-mint-ink);
+}
+
+.ls-cap-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+/* ==========================================================================
+   SECTION 05: Quality Boundaries & Interactive Scope Builder
+   ========================================================================== */
+
+.ls-scope-section {
+  padding-block: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+.ls-scope-grid {
+  display: grid;
+  grid-template-columns: 0.82fr 1.18fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.ls-standards-panel {
+  background: var(--sapho-surface);
+  border: 1px solid var(--sapho-border);
+  border-radius: 14px;
+  padding: clamp(1.75rem, 3.2vw, 2.5rem);
+}
+
+.ls-builder-panel {
+  background: var(--sapho-surface);
+  border: 1px solid var(--sapho-border);
+  border-radius: 14px;
+  padding: clamp(1.75rem, 3.5vw, 2.75rem);
+}
+
+body.sapho-services .scope-chip {
+  border-radius: 6px;
+  border-color: var(--sapho-border);
+  background: var(--sapho-surface-alt);
+  color: var(--sapho-ink);
+  font-size: 0.84rem;
+}
+
+body.sapho-services .scope-chip[aria-pressed="true"] {
+  background: var(--sapho-teal);
+  border-color: var(--sapho-teal);
+  color: #ffffff;
+}
+
+[data-theme="dark"] body.sapho-services .scope-chip[aria-pressed="true"] {
+  background: var(--sapho-mint);
+  border-color: var(--sapho-mint);
+  color: var(--sapho-mint-ink);
+}
+
+.ls-notice {
+  display: flex;
+  gap: 0.8rem;
+  align-items: flex-start;
+  padding: 0.95rem 1.1rem;
+  border-radius: 8px;
+  background: var(--sapho-surface-alt);
+  border: 1px solid var(--sapho-border);
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: var(--sapho-ink-body);
+  margin-bottom: 1.5rem;
+}
+
+.ls-checklist-box {
+  padding: 1.25rem;
+  border-radius: 10px;
+  background: var(--sapho-surface-alt);
+  border: 1px solid var(--sapho-border);
+  margin-bottom: 1.5rem;
+}
+
+/* ==========================================================================
+   SECTION 06: Final CTA & Minimal Dark-Teal Footer
+   ========================================================================== */
+
+.ls-cta-section {
+  padding: 0 0 clamp(2.5rem, 4.5vw, 4rem);
+}
+
+.ls-cta-banner {
+  background: linear-gradient(125deg, #10252a 0%, #153137 65%, #0e2226 100%);
+  color: #ffffff;
+  border-radius: 14px;
+  padding: clamp(2rem, 4.2vw, 3.5rem);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+}
+
+.sapho-footer {
+  background: var(--sapho-teal-deep);
+  color: #d6e2e4;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-block: clamp(3rem, 5vw, 4.25rem) 2rem;
+}
+
+.sapho-footer__grid {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr 1fr 1.1fr;
+  gap: 2.5rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sapho-footer__title {
+  font-family: var(--sapho-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--sapho-mint);
+  margin: 0 0 0.9rem;
+}
+
+.sapho-footer__links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.sapho-footer__links a {
+  font-size: 0.88rem;
+  color: #c6d6d8;
+  text-decoration: none;
+}
+
+.sapho-footer__links a:hover {
+  color: var(--sapho-mint);
+}
+
+.sapho-footer__note {
+  padding: 1rem 1.1rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 0.81rem;
+  line-height: 1.55;
+  color: #9db2b5;
+}
+
+.sapho-footer__bottom {
+  padding-top: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.78rem;
+  color: #849a9e;
+}
+
+/* Responsive */
+@media (max-width: 1180px) {
+  .sapho-nav-links,
+  .sapho-nav-actions .sapho-btn {
+    display: none;
+  }
+
+  .sapho-nav-actions .mobile-menu-btn {
+    display: grid;
+  }
+}
+
+@media (max-width: 980px) {
+  .ls-hero__bottom,
+  .ls-overview-top,
+  .ls-ledger-row,
+  .ls-inv-split,
+  .ls-cap-box,
+  .ls-scope-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ls-hero__meta-col {
+    padding-left: 0;
+    padding-top: 1.25rem;
+    border-left: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+  }
+
+  .ls-pipeline-steps,
+  .sapho-footer__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .ls-pipeline-steps,
+  .sapho-footer__grid {
+    grid-template-columns: 1fr;
+  }
+}
