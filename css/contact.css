@@ -772,6 +772,20 @@ body.sapho-contact .accordion-trigger[aria-expanded="true"] .accordion-icon {
 }
 
 @media (max-width: 640px) {
+  .ct-hero__media,
+  .ct-pathway-photo {
+    height: 230px;
+  }
+
+  .ct-pathway-row {
+    padding-block: 0.95rem;
+    gap: 0.45rem;
+  }
+
+  .ct-cta-section {
+    padding-bottom: 1.75rem;
+  }
+
   .ct-form-row-2,
   .ct-pathway-row,
   .sapho-footer__grid {

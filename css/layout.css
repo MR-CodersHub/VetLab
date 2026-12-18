@@ -787,3 +787,382 @@ body[class*="sapho-"] .mobile-drawer > .mono-code {
     height: 31px;
   }
 }
+
+/* ==========================================================================
+   Shared Multi-Viewport Layout, Padding, Border & Margin System (All 8 Pages)
+   ========================================================================== */
+
+/* Large & Ultra-Wide Desktops (>= 1600px) */
+@media (min-width: 1600px) {
+  html body[class*="sapho-"] .sapho-container {
+    width: min(100% - clamp(3.5rem, 5vw, 6.5rem), 1480px);
+  }
+
+  html body[class*="sapho-"] .sapho-hero-wrap,
+  html body[class*="sapho-"] .ra-hero-wrap,
+  html body[class*="sapho-"] .ls-hero-wrap,
+  html body[class*="sapho-"] .fac-hero-wrap,
+  html body[class*="sapho-"] .ar-hero-wrap,
+  html body[class*="sapho-"] .rp-hero-wrap,
+  html body[class*="sapho-"] .ab-hero-wrap,
+  html body[class*="sapho-"] .ct-hero-wrap {
+    padding: 1.35rem;
+  }
+
+  html body[class*="sapho-"] .sapho-hero,
+  html body[class*="sapho-"] .ra-hero,
+  html body[class*="sapho-"] .ls-hero,
+  html body[class*="sapho-"] .fac-hero,
+  html body[class*="sapho-"] .ar-hero,
+  html body[class*="sapho-"] .rp-hero,
+  html body[class*="sapho-"] .ab-hero,
+  html body[class*="sapho-"] .ct-hero {
+    border-radius: 18px;
+  }
+
+  html body[class*="sapho-"] .sapho-overlap-card,
+  html body[class*="sapho-"] .sapho-metrics-card,
+  html body[class*="sapho-"] .sapho-welfare-card,
+  html body[class*="sapho-"] .ra-obs-shell,
+  html body[class*="sapho-"] .ra-genetics-card,
+  html body[class*="sapho-"] .ra-disease-card,
+  html body[class*="sapho-"] .ra-diag-card,
+  html body[class*="sapho-"] .ls-overview-card,
+  html body[class*="sapho-"] .ls-pipeline-strip,
+  html body[class*="sapho-"] .ls-inv-split,
+  html body[class*="sapho-"] .ls-cap-box,
+  html body[class*="sapho-"] .fac-diorama-shell,
+  html body[class*="sapho-"] .fac-env-card,
+  html body[class*="sapho-"] .fac-equip-card,
+  html body[class*="sapho-"] .ar-model-shell,
+  html body[class*="sapho-"] .ar-triad-card,
+  html body[class*="sapho-"] .ar-gov-wrap,
+  html body[class*="sapho-"] .ar-care-content,
+  html body[class*="sapho-"] .rp-featured-card,
+  html body[class*="sapho-"] .rp-repo-shell,
+  html body[class*="sapho-"] .rp-taxonomy-band,
+  html body[class*="sapho-"] .rp-integrity-card,
+  html body[class*="sapho-"] .ab-philosophy-card,
+  html body[class*="sapho-"] .ab-objectives-grid,
+  html body[class*="sapho-"] .ab-values-band,
+  html body[class*="sapho-"] .ct-form-shell,
+  html body[class*="sapho-"] .ct-pathways-card,
+  html body[class*="sapho-"] .ct-directory-band,
+  html body[class*="sapho-"] .ct-faq-card {
+    border-radius: 20px;
+    padding: clamp(2.5rem, 3.6vw, 4rem);
+  }
+
+  html body[class*="sapho-"] .sapho-footer {
+    padding-block: 4.75rem 2.5rem;
+  }
+
+  html body[class*="sapho-"] .sapho-footer__grid {
+    gap: 3.25rem;
+    padding-bottom: 3rem;
+  }
+}
+
+/* Tablets & Small Laptops (641px - 980px) */
+@media (min-width: 641px) and (max-width: 980px) {
+  html body[class*="sapho-"] .sapho-container {
+    width: min(100% - 2.5rem, 1320px);
+  }
+
+  html body[class*="sapho-"] .ra-hero__body,
+  html body[class*="sapho-"] .ls-hero__inner,
+  html body[class*="sapho-"] .fac-hero__grid,
+  html body[class*="sapho-"] .ar-hero__layout,
+  html body[class*="sapho-"] .rp-hero__inner,
+  html body[class*="sapho-"] .ab-hero__inner,
+  html body[class*="sapho-"] .ct-hero__grid {
+    padding: 2.35rem 1.85rem 2.6rem;
+    gap: 1.75rem;
+  }
+
+  html body[class*="sapho-"] .sapho-overlap-card,
+  html body[class*="sapho-"] .sapho-metrics-card,
+  html body[class*="sapho-"] .sapho-workflow-panel,
+  html body[class*="sapho-"] .sapho-welfare-card,
+  html body[class*="sapho-"] .sapho-cta-box,
+  html body[class*="sapho-"] .ra-obs-shell,
+  html body[class*="sapho-"] .ra-genetics-card,
+  html body[class*="sapho-"] .ra-disease-card,
+  html body[class*="sapho-"] .ra-diag-card,
+  html body[class*="sapho-"] .ls-overview-card,
+  html body[class*="sapho-"] .ls-pipeline-strip,
+  html body[class*="sapho-"] .ls-inv-split,
+  html body[class*="sapho-"] .ls-cap-box,
+  html body[class*="sapho-"] .ls-standards-panel,
+  html body[class*="sapho-"] .ls-builder-panel,
+  html body[class*="sapho-"] .ls-cta-banner,
+  html body[class*="sapho-"] .fac-diorama-shell,
+  html body[class*="sapho-"] .fac-env-card,
+  html body[class*="sapho-"] .fac-equip-card,
+  html body[class*="sapho-"] .fac-cta-box,
+  html body[class*="sapho-"] .ar-model-shell,
+  html body[class*="sapho-"] .ar-triad-card,
+  html body[class*="sapho-"] .ar-gov-wrap,
+  html body[class*="sapho-"] .ar-care-content,
+  html body[class*="sapho-"] .ar-cta-banner,
+  html body[class*="sapho-"] .rp-featured-card,
+  html body[class*="sapho-"] .rp-repo-shell,
+  html body[class*="sapho-"] .rp-taxonomy-band,
+  html body[class*="sapho-"] .rp-integrity-card,
+  html body[class*="sapho-"] .rp-cta-banner,
+  html body[class*="sapho-"] .ab-philosophy-card,
+  html body[class*="sapho-"] .ab-objectives-grid,
+  html body[class*="sapho-"] .ab-values-band,
+  html body[class*="sapho-"] .ab-cta-banner,
+  html body[class*="sapho-"] .ct-form-shell,
+  html body[class*="sapho-"] .ct-pathways-card,
+  html body[class*="sapho-"] .ct-directory-band,
+  html body[class*="sapho-"] .ct-faq-card,
+  html body[class*="sapho-"] .ct-cta-banner {
+    padding: 1.85rem;
+    gap: 1.75rem;
+    border-radius: 14px;
+  }
+
+  html body[class*="sapho-"] .ra-obs-stage,
+  html body[class*="sapho-"] .ls-cap-stage,
+  html body[class*="sapho-"] .fac-diorama-stage,
+  html body[class*="sapho-"] .ar-model-stage,
+  html body[class*="sapho-"] .ab-cell-stage {
+    min-height: 380px;
+  }
+}
+
+/* Mobile Phones (<= 640px) */
+@media (max-width: 640px) {
+  html body[class*="sapho-"] .sapho-container {
+    width: min(100% - 1.5rem, 1320px);
+  }
+
+  html body[class*="sapho-"] .sapho-hero-wrap,
+  html body[class*="sapho-"] .ra-hero-wrap,
+  html body[class*="sapho-"] .ls-hero-wrap,
+  html body[class*="sapho-"] .fac-hero-wrap,
+  html body[class*="sapho-"] .ar-hero-wrap,
+  html body[class*="sapho-"] .rp-hero-wrap,
+  html body[class*="sapho-"] .ab-hero-wrap,
+  html body[class*="sapho-"] .ct-hero-wrap {
+    padding: 0.5rem;
+  }
+
+  html body[class*="sapho-"] .sapho-hero,
+  html body[class*="sapho-"] .ra-hero,
+  html body[class*="sapho-"] .ls-hero,
+  html body[class*="sapho-"] .fac-hero,
+  html body[class*="sapho-"] .ar-hero,
+  html body[class*="sapho-"] .rp-hero,
+  html body[class*="sapho-"] .ab-hero,
+  html body[class*="sapho-"] .ct-hero {
+    border-radius: 12px;
+  }
+
+  html body[class*="sapho-"] .ra-hero__body,
+  html body[class*="sapho-"] .ls-hero__inner,
+  html body[class*="sapho-"] .fac-hero__grid,
+  html body[class*="sapho-"] .ar-hero__layout,
+  html body[class*="sapho-"] .rp-hero__inner,
+  html body[class*="sapho-"] .ab-hero__inner,
+  html body[class*="sapho-"] .ct-hero__grid {
+    padding: 1.85rem 1.15rem 2.1rem;
+    gap: 1.45rem;
+  }
+
+  html body[class*="sapho-"] .sapho-metrics-section,
+  html body[class*="sapho-"] .sapho-cap-section,
+  html body[class*="sapho-"] .sapho-workflow-section,
+  html body[class*="sapho-"] .sapho-welfare-section,
+  html body[class*="sapho-"] .ra-obs-section,
+  html body[class*="sapho-"] .ra-monograph-section,
+  html body[class*="sapho-"] .ls-overview-section,
+  html body[class*="sapho-"] .ls-scope-section,
+  html body[class*="sapho-"] .fac-overview-section,
+  html body[class*="sapho-"] .fac-equip-section,
+  html body[class*="sapho-"] .ar-model-section,
+  html body[class*="sapho-"] .rp-featured-section,
+  html body[class*="sapho-"] .ab-philosophy-section,
+  html body[class*="sapho-"] .ct-studio-section {
+    padding-block: 1.65rem;
+  }
+
+  html body[class*="sapho-"] .sapho-overlap-card,
+  html body[class*="sapho-"] .sapho-metrics-card,
+  html body[class*="sapho-"] .sapho-workflow-panel,
+  html body[class*="sapho-"] .sapho-cap-white,
+  html body[class*="sapho-"] .sapho-cap-dark,
+  html body[class*="sapho-"] .sapho-welfare-card,
+  html body[class*="sapho-"] .sapho-cta-box,
+  html body[class*="sapho-"] .ra-obs-shell,
+  html body[class*="sapho-"] .ra-monograph-panel,
+  html body[class*="sapho-"] .ra-genetics-card,
+  html body[class*="sapho-"] .ra-disease-card,
+  html body[class*="sapho-"] .ra-diag-card,
+  html body[class*="sapho-"] .ls-overview-card,
+  html body[class*="sapho-"] .ls-pipeline-strip,
+  html body[class*="sapho-"] .ls-inv-split,
+  html body[class*="sapho-"] .ls-cap-box,
+  html body[class*="sapho-"] .ls-standards-panel,
+  html body[class*="sapho-"] .ls-builder-panel,
+  html body[class*="sapho-"] .ls-cta-banner,
+  html body[class*="sapho-"] .fac-diorama-shell,
+  html body[class*="sapho-"] .fac-env-card,
+  html body[class*="sapho-"] .fac-equip-card,
+  html body[class*="sapho-"] .fac-profile-card,
+  html body[class*="sapho-"] .fac-cta-box,
+  html body[class*="sapho-"] .ar-model-shell,
+  html body[class*="sapho-"] .ar-triad-card,
+  html body[class*="sapho-"] .ar-gov-wrap,
+  html body[class*="sapho-"] .ar-care-content,
+  html body[class*="sapho-"] .ar-cta-banner,
+  html body[class*="sapho-"] .rp-featured-card,
+  html body[class*="sapho-"] .rp-repo-shell,
+  html body[class*="sapho-"] .rp-taxonomy-band,
+  html body[class*="sapho-"] .rp-integrity-card,
+  html body[class*="sapho-"] .rp-cta-banner,
+  html body[class*="sapho-"] .ab-philosophy-card,
+  html body[class*="sapho-"] .ab-objectives-grid,
+  html body[class*="sapho-"] .ab-values-band,
+  html body[class*="sapho-"] .ab-cta-banner,
+  html body[class*="sapho-"] .ab-split-left,
+  html body[class*="sapho-"] .ab-split-right,
+  html body[class*="sapho-"] .fac-circ-dark,
+  html body[class*="sapho-"] .fac-circ-white,
+  html body[class*="sapho-"] .ct-form-shell,
+  html body[class*="sapho-"] .ct-pathways-card,
+  html body[class*="sapho-"] .ct-directory-band,
+  html body[class*="sapho-"] .ct-faq-card,
+  html body[class*="sapho-"] .ct-cta-banner {
+    padding: 1.25rem;
+    gap: 1.25rem;
+    border-radius: 12px;
+  }
+
+  html body[class*="sapho-"] .ab-split-shell,
+  html body[class*="sapho-"] .fac-circ-split {
+    border-radius: 12px;
+  }
+
+  html body[class*="sapho-"] .ab-split-left,
+  html body[class*="sapho-"] .ab-split-right,
+  html body[class*="sapho-"] .fac-circ-dark,
+  html body[class*="sapho-"] .fac-circ-white {
+    border-radius: 0;
+  }
+
+  html body[class*="sapho-"] .ra-obs-stage,
+  html body[class*="sapho-"] .ls-cap-stage,
+  html body[class*="sapho-"] .fac-diorama-stage,
+  html body[class*="sapho-"] .ar-model-stage,
+  html body[class*="sapho-"] .ab-cell-stage {
+    min-height: 310px;
+  }
+
+  html body[class*="sapho-"] .sapho-footer {
+    padding-block: 2.25rem 1.5rem;
+  }
+
+  html body[class*="sapho-"] .sapho-footer__grid {
+    gap: 1.5rem;
+    padding-bottom: 1.75rem;
+  }
+}
+
+/* Small Mobile Phones (<= 480px) */
+@media (max-width: 480px) {
+  html body[class*="sapho-"] .sapho-container {
+    width: min(100% - 1.15rem, 1320px);
+  }
+
+  html body[class*="sapho-"] .sapho-hero-wrap,
+  html body[class*="sapho-"] .ra-hero-wrap,
+  html body[class*="sapho-"] .ls-hero-wrap,
+  html body[class*="sapho-"] .fac-hero-wrap,
+  html body[class*="sapho-"] .ar-hero-wrap,
+  html body[class*="sapho-"] .rp-hero-wrap,
+  html body[class*="sapho-"] .ab-hero-wrap,
+  html body[class*="sapho-"] .ct-hero-wrap {
+    padding: 0.38rem;
+  }
+
+  html body[class*="sapho-"] .sapho-hero,
+  html body[class*="sapho-"] .ra-hero,
+  html body[class*="sapho-"] .ls-hero,
+  html body[class*="sapho-"] .fac-hero,
+  html body[class*="sapho-"] .ar-hero,
+  html body[class*="sapho-"] .rp-hero,
+  html body[class*="sapho-"] .ab-hero,
+  html body[class*="sapho-"] .ct-hero {
+    border-radius: 10px;
+  }
+
+  html body[class*="sapho-"] .ra-hero__body,
+  html body[class*="sapho-"] .ls-hero__inner,
+  html body[class*="sapho-"] .fac-hero__grid,
+  html body[class*="sapho-"] .ar-hero__layout,
+  html body[class*="sapho-"] .rp-hero__inner,
+  html body[class*="sapho-"] .ab-hero__inner,
+  html body[class*="sapho-"] .ct-hero__grid {
+    padding: 1.5rem 0.95rem 1.75rem;
+    gap: 1.2rem;
+  }
+
+  html body[class*="sapho-"] .sapho-overlap-card,
+  html body[class*="sapho-"] .sapho-metrics-card,
+  html body[class*="sapho-"] .sapho-workflow-panel,
+  html body[class*="sapho-"] .sapho-cap-white,
+  html body[class*="sapho-"] .sapho-cap-dark,
+  html body[class*="sapho-"] .sapho-welfare-card,
+  html body[class*="sapho-"] .sapho-cta-box,
+  html body[class*="sapho-"] .ra-obs-shell,
+  html body[class*="sapho-"] .ra-monograph-panel,
+  html body[class*="sapho-"] .ra-genetics-card,
+  html body[class*="sapho-"] .ra-disease-card,
+  html body[class*="sapho-"] .ra-diag-card,
+  html body[class*="sapho-"] .ls-overview-card,
+  html body[class*="sapho-"] .ls-pipeline-strip,
+  html body[class*="sapho-"] .ls-inv-split,
+  html body[class*="sapho-"] .ls-cap-box,
+  html body[class*="sapho-"] .ls-standards-panel,
+  html body[class*="sapho-"] .ls-builder-panel,
+  html body[class*="sapho-"] .ls-cta-banner,
+  html body[class*="sapho-"] .fac-diorama-shell,
+  html body[class*="sapho-"] .fac-env-card,
+  html body[class*="sapho-"] .fac-equip-card,
+  html body[class*="sapho-"] .fac-profile-card,
+  html body[class*="sapho-"] .fac-cta-box,
+  html body[class*="sapho-"] .ar-model-shell,
+  html body[class*="sapho-"] .ar-triad-card,
+  html body[class*="sapho-"] .ar-gov-wrap,
+  html body[class*="sapho-"] .ar-care-content,
+  html body[class*="sapho-"] .ar-cta-banner,
+  html body[class*="sapho-"] .rp-featured-card,
+  html body[class*="sapho-"] .rp-repo-shell,
+  html body[class*="sapho-"] .rp-taxonomy-band,
+  html body[class*="sapho-"] .rp-integrity-card,
+  html body[class*="sapho-"] .rp-cta-banner,
+  html body[class*="sapho-"] .ab-philosophy-card,
+  html body[class*="sapho-"] .ab-objectives-grid,
+  html body[class*="sapho-"] .ab-values-band,
+  html body[class*="sapho-"] .ab-cta-banner,
+  html body[class*="sapho-"] .ct-form-shell,
+  html body[class*="sapho-"] .ct-pathways-card,
+  html body[class*="sapho-"] .ct-directory-band,
+  html body[class*="sapho-"] .ct-faq-card,
+  html body[class*="sapho-"] .ct-cta-banner {
+    padding: 1rem;
+    gap: 1rem;
+    border-radius: 10px;
+  }
+
+  html body[class*="sapho-"] .ra-obs-stage,
+  html body[class*="sapho-"] .ls-cap-stage,
+  html body[class*="sapho-"] .fac-diorama-stage,
+  html body[class*="sapho-"] .ar-model-stage,
+  html body[class*="sapho-"] .ab-cell-stage {
+    min-height: 270px;
+  }
+}

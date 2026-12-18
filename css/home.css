@@ -992,6 +992,15 @@ body.sapho-home .mobile-drawer {
 }
 
 @media (max-width: 980px) {
+  .sapho-hero {
+    min-height: auto;
+  }
+
+  .sapho-hero__body {
+    padding: 2.25rem 1.75rem 2.75rem;
+    gap: 2rem;
+  }
+
   .sapho-overlap-card {
     margin-top: 1.25rem;
     grid-template-columns: 1fr;
@@ -1007,6 +1016,16 @@ body.sapho-home .mobile-drawer {
   .sapho-welfare-card,
   .sapho-cta-box {
     grid-template-columns: 1fr;
+  }
+
+  .sapho-metric-item {
+    padding-bottom: 1.15rem;
+    border-bottom: 1px solid var(--sapho-border);
+  }
+
+  .sapho-metric-item:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
   }
 
   .sapho-focal-stat {
@@ -1027,6 +1046,27 @@ body.sapho-home .mobile-drawer {
 }
 
 @media (max-width: 640px) {
+  .sapho-hero__body {
+    padding: 1.75rem 1.15rem 2.1rem;
+    gap: 1.5rem;
+  }
+
+  .sapho-overlap-section {
+    padding-bottom: 1.65rem;
+  }
+
+  .sapho-workflow-stage-box {
+    height: 220px;
+  }
+
+  .sapho-cta-media {
+    min-height: 200px;
+  }
+
+  .sapho-cta-section {
+    padding-bottom: 1.75rem;
+  }
+
   .sapho-overlap-media,
   .sapho-rail-steps,
   .sapho-welfare-pillars,
@@ -1037,6 +1077,11 @@ body.sapho-home .mobile-drawer {
 }
 
 @media (max-width: 480px) {
+  .sapho-hero__body {
+    padding: 1.45rem 0.95rem 1.75rem;
+    gap: 1.2rem;
+  }
+
   .sapho-hero__headline {
     font-size: clamp(1.75rem, 6.5vw, 2.2rem);
   }

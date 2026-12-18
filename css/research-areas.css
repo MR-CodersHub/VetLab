@@ -782,6 +782,10 @@ body.sapho-subpage .accordion-trigger[aria-expanded="true"] .accordion-icon {
     grid-template-columns: 1fr;
   }
 
+  .ra-monograph-panel--offset {
+    margin-top: 0;
+  }
+
   .ra-phase-grid,
   .sapho-footer__grid {
     grid-template-columns: 1fr 1fr;
@@ -789,6 +793,19 @@ body.sapho-subpage .accordion-trigger[aria-expanded="true"] .accordion-icon {
 }
 
 @media (max-width: 640px) {
+  .ra-hero__media-box {
+    height: 240px;
+  }
+
+  .ra-diag-cta-strip {
+    margin-top: 1.35rem;
+    padding-top: 1.25rem;
+  }
+
+  .ra-diagnostics-section {
+    padding-bottom: 1.75rem;
+  }
+
   .ra-phase-grid,
   .sapho-footer__grid {
     grid-template-columns: 1fr;

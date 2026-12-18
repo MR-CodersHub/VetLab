@@ -768,6 +768,32 @@ body.sapho-about .tab-btn[aria-selected="true"] {
 }
 
 @media (max-width: 640px) {
+  .ab-hero__frame,
+  .ab-media-stagger__top,
+  .ab-media-stagger__bottom,
+  .ab-values-photo {
+    height: 225px;
+  }
+
+  .ab-hero__callout {
+    padding: 1rem;
+  }
+
+  .ab-spine {
+    padding-left: 1.5rem;
+    gap: 1.35rem;
+  }
+
+  .ab-spine__node::before {
+    left: -1.92rem;
+    width: 10px;
+    height: 10px;
+  }
+
+  .ab-cta-section {
+    padding-bottom: 1.75rem;
+  }
+
   .sapho-footer__grid {
     grid-template-columns: 1fr;
   }
