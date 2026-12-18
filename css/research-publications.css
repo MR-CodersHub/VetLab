@@ -825,6 +825,11 @@ body.sapho-publications .vetlab-modal .btn--ghost {
 }
 
 @media (max-width: 640px) {
+  body.sapho-publications .pub-search-input {
+    min-width: 0;
+    width: 100%;
+  }
+
   .rp-masthead-bar {
     padding: 0.65rem 0;
     gap: 0.35rem;

@@ -1047,7 +1047,7 @@ body.sapho-home .mobile-drawer {
 
 @media (max-width: 640px) {
   .sapho-hero__body {
-    padding: 1.75rem 1.15rem 2.1rem;
+    padding: 2.45rem 1.15rem 2.1rem;
     gap: 1.5rem;
   }
 
@@ -1078,7 +1078,7 @@ body.sapho-home .mobile-drawer {
 
 @media (max-width: 480px) {
   .sapho-hero__body {
-    padding: 1.45rem 0.95rem 1.75rem;
+    padding: 2.2rem 0.95rem 1.75rem;
     gap: 1.2rem;
   }
 

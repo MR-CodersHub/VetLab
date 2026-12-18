@@ -858,6 +858,11 @@ body.sapho-facilities .tab-btn[aria-selected="true"] {
   .sapho-footer__grid {
     grid-template-columns: 1fr;
   }
+
+  .fac-flow-line > span[aria-hidden="true"] {
+    display: inline-block;
+    transform: rotate(90deg);
+  }
 }
 
 @media (max-width: 480px) {

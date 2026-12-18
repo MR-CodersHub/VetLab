@@ -9,25 +9,45 @@
       window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     // 1. Scroll-triggered section & element reveals
-    const revealEls = document.querySelectorAll('[data-reveal]');
+    const revealEls = Array.from(document.querySelectorAll('[data-reveal]'));
     if (reduced || !('IntersectionObserver' in window)) {
       revealEls.forEach((el) => el.classList.add('is-visible'));
     } else {
+      const revealNode = (el) => {
+        const delay = el.getAttribute('data-reveal-delay');
+        if (delay && !el.style.transitionDelay) {
+          el.style.transitionDelay = `${delay}ms`;
+        }
+        el.classList.add('is-visible');
+      };
+
       const observer = new IntersectionObserver(
         (entries) => {
           entries.forEach((entry) => {
             if (!entry.isIntersecting) return;
-            const delay = entry.target.getAttribute('data-reveal-delay');
-            if (delay) {
-              entry.target.style.transitionDelay = `${delay}ms`;
-            }
-            entry.target.classList.add('is-visible');
+            revealNode(entry.target);
             observer.unobserve(entry.target);
           });
         },
-        { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+        { threshold: 0.02, rootMargin: '0px 0px -8px 0px' }
       );
       revealEls.forEach((el) => observer.observe(el));
+
+      // Fallback sweep ensures tall mobile cards or hash jumps never stay unrevealed
+      const sweepVisibleOrPassed = () => {
+        const vh = window.innerHeight || 640;
+        revealEls.forEach((el) => {
+          if (el.classList.contains('is-visible')) return;
+          const rect = el.getBoundingClientRect();
+          if (rect.top < vh * 0.96) {
+            revealNode(el);
+            observer.unobserve(el);
+          }
+        });
+      };
+      window.addEventListener('scroll', sweepVisibleOrPassed, { passive: true });
+      window.addEventListener('resize', sweepVisibleOrPassed, { passive: true });
+      window.setTimeout(sweepVisibleOrPassed, 60);
     }
 
     // 2. Smooth scroll-linked parallax on layered elements

@@ -251,12 +251,9 @@ p:last-child {
   transition: opacity 720ms var(--ease-expo), transform 780ms var(--ease-expo);
 }
 
-[data-reveal="left"] {
-  transform: translateX(-32px);
-}
-
+[data-reveal="left"],
 [data-reveal="right"] {
-  transform: translateX(32px);
+  transform: translateY(20px);
 }
 
 [data-reveal="scale"] {
