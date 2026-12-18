@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Facilities &amp; Infrastructure — VetLab 3D Laboratory Environment Profiles</title>
-  <meta name="description" content="Explore VetLab's interactive 3D research facility diorama, configurable laboratory environment zones, equipment categories, and biosafety circulation schematics.">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23071e26'/%3E%3Cpath d='M20 18h24M26 18v12l-9 18a4 4 0 0 0 3.6 6h22.8a4 4 0 0 0 3.6-6l-9-18V18' fill='none' stroke='%232ee6d6' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='42' r='4' fill='%23f45d48'/%3E%3C/svg%3E">
+  <title>Facilities — VetLab Laboratory Infrastructure &amp; Controlled Environments</title>
+  <meta name="description" content="Explore VetLab's reference laboratory facilities architecture including containment wings, directional airflow cascades, microscopy instrumentation, and cryogenic archive zoning.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2312292e'/%3E%3Cpath d='M20 18h24M26 18v12l-9 18a4 4 0 0 0 3.6 6h22.8a4 4 0 0 0 3.6-6l-9-18V18' fill='none' stroke='%23c4ecc7' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='42' r='4' fill='%23c4ecc7'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
   <script>
     (function () {
       try {
@@ -22,40 +22,11 @@
   <link rel="stylesheet" href="../css/base.css">
   <link rel="stylesheet" href="../css/layout.css">
   <link rel="stylesheet" href="../css/components.css">
-  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="stylesheet" href="../css/facilities.css">
 </head>
-<body>
+<body class="sapho-facilities">
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <div class="page-transition-curtain" aria-hidden="true"><span class="curtain-mark">VetLab // Facilities</span></div>
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-mark" href="../index.html" aria-label="VetLab Home">
-        <span class="brand-emblem" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/><circle cx="12" cy="15.5" r="1.5" fill="currentColor"/></svg></span>
-        <span class="brand-text"><span class="brand-name">VetLab</span><span class="brand-tag">Research Systems</span></span>
-      </a>
-      <nav class="primary-nav" aria-label="Primary navigation">
-        <a class="nav-link" href="../index.html">Home</a>
-        <a class="nav-link" href="about.html">About</a>
-        <a class="nav-link" href="research-areas.html">Research Areas</a>
-        <a class="nav-link" href="laboratory-services.html">Laboratory Services</a>
-        <a class="nav-link" href="animal-research.html">Animal Research</a>
-        <a class="nav-link" href="research-publications.html">Publications</a>
-        <a class="nav-link" href="facilities.html" aria-current="page">Facilities</a>
-        <a class="nav-link" href="contact.html">Contact</a>
-      </nav>
-      <div class="header-actions">
-        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle dark and light theme" aria-pressed="false">
-          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
-          <span class="theme-label-text">Dark Mode</span>
-        </button>
-        <button class="mobile-menu-btn" type="button" data-mobile-menu-toggle aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-        </button>
-      </div>
-    </div>
-  </header>
 
   <div id="mobile-nav-drawer" class="mobile-drawer" aria-hidden="true">
     <nav aria-label="Mobile navigation">
@@ -66,214 +37,400 @@
         <li><a class="mobile-nav-link" href="laboratory-services.html"><span>Laboratory Services</span><span class="mobile-nav-num">04</span></a></li>
         <li><a class="mobile-nav-link" href="animal-research.html"><span>Animal Research</span><span class="mobile-nav-num">05</span></a></li>
         <li><a class="mobile-nav-link" href="research-publications.html"><span>Research Publications</span><span class="mobile-nav-num">06</span></a></li>
-        <li><a class="mobile-nav-link" href="facilities.html"><span>Facilities</span><span class="mobile-nav-num">07</span></a></li>
+        <li><a class="mobile-nav-link" href="facilities.html" aria-current="page"><span>Facilities</span><span class="mobile-nav-num">07</span></a></li>
         <li><a class="mobile-nav-link" href="contact.html"><span>Contact</span><span class="mobile-nav-num">08</span></a></li>
       </ul>
     </nav>
-    <p class="mono-code" style="color:var(--text-on-dark-muted);">VetLab // Research Infrastructure</p>
+    <p class="mono-code" style="color:var(--text-on-dark-muted);">VetLab // Reference Infrastructure</p>
+  </div>
+
+  <div class="sapho-nav-panel">
+    <nav class="sapho-nav-links" aria-label="Primary navigation">
+      <a class="nav-link" href="../index.html">Home</a>
+      <a class="nav-link" href="about.html">About</a>
+      <a class="nav-link" href="research-areas.html">Research</a>
+      <a class="nav-link" href="laboratory-services.html">Services</a>
+      <a class="nav-link" href="animal-research.html">Welfare</a>
+      <a class="nav-link" href="research-publications.html">Publications</a>
+      <a class="nav-link" href="facilities.html" aria-current="page">Facilities</a>
+    </nav>
+
+    <div class="sapho-nav-actions">
+      <a class="sapho-btn sapho-btn--outline-light sapho-btn--compact" href="contact.html">Contact</a>
+      <a class="sapho-btn sapho-btn--dark sapho-btn--compact" href="laboratory-services.html">Lab Services</a>
+      <button class="sapho-theme-icon-btn" type="button" data-theme-toggle aria-label="Toggle dark and light theme" aria-pressed="false" title="Toggle theme">
+        <svg class="theme-icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="theme-icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        <span class="theme-label-text sr-only">Dark Mode</span>
+      </button>
+      <button class="mobile-menu-btn" type="button" data-mobile-menu-toggle aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
   </div>
 
   <main id="main-content">
-    <!-- SECTION 1: Architectural Cleanroom Hero -->
-    <section class="section-band band-dark" aria-labelledby="fac-hero-heading">
-      <div class="container split-asymmetric">
-        <div>
-          <span class="eyebrow eyebrow--on-dark">Research Infrastructure</span>
-          <h1 id="fac-hero-heading" style="margin-bottom:1.15rem;">
-            Precision <span class="italic-accent">Environments</span> for Biological Discovery
-          </h1>
-          <p class="lead">
-            Explore VetLab's architectural facility zoning profiles, reference instrumentation categories, and directional bio-containment workflow blueprints.
-          </p>
-          <p class="mono-code" style="color:var(--turquoise-400);font-size:0.78rem;">
-            NOTE // Profiles illustrate configurable laboratory templates, not specific physical asset ownership claims.
-          </p>
-        </div>
+    <!-- SECTION 01: Hero -->
+    <section class="fac-hero-wrap" aria-labelledby="facilities-hero-heading">
+      <div class="fac-hero">
+        <header class="sapho-topbar">
+          <a class="sapho-brand" href="../index.html" aria-label="VetLab Home">
+            <span class="sapho-brand__mark" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/>
+                <circle cx="12" cy="15.5" r="1.4" fill="currentColor"/>
+              </svg>
+            </span>
+            <span class="sapho-brand__text">
+              <span class="sapho-brand__name">VetLab</span>
+              <span class="sapho-brand__tag">Research Systems</span>
+            </span>
+          </a>
+        </header>
 
-        <figure class="media-frame" style="height:360px;margin:0;border:1px solid rgba(190,238,245,0.22);" data-parallax="-0.05">
-          <img src="../assets/images/facilities-hero-corridor.jpg" alt="Cleanroom scientific research environment with controlled atmospheric zoning" width="900" height="620" loading="eager">
-        </figure>
-      </div>
-    </section>
-
-    <!-- SECTION 2: Interactive 3D Multi-Wing Facility Diorama -->
-    <section class="section-band band-navy" aria-labelledby="fac-3d-heading">
-      <div class="container">
-        <div style="max-width:64ch;margin-bottom:2rem;" data-reveal>
-          <span class="eyebrow eyebrow--on-dark">3D Architectural Blueprint</span>
-          <h2 id="fac-3d-heading">Interactive Facility Zone Diorama</h2>
-          <p class="lead">Select a laboratory wing inside the 3D compound to inspect its operational role, zoning rationale, and environment controls.</p>
-        </div>
-
-        <div class="split-asymmetric">
-          <div class="webgl-stage" style="height:460px;" data-webgl-host data-reveal="scale">
-            <canvas class="webgl-canvas" data-webgl-scene="facility-diorama" aria-label="Interactive 3D architectural diorama of four modular laboratory facility wings"></canvas>
-            <div class="webgl-hud">
-              <div class="webgl-hud-top">
-                <div class="webgl-controls" role="group" aria-label="Select laboratory facility wing">
-                  <button type="button" class="webgl-mode-btn is-active" data-scene-mode="containment" aria-pressed="true">Containment</button>
-                  <button type="button" class="webgl-mode-btn" data-scene-mode="molecular" aria-pressed="false">Molecular</button>
-                  <button type="button" class="webgl-mode-btn" data-scene-mode="microscopy" aria-pressed="false">Microscopy</button>
-                  <button type="button" class="webgl-mode-btn" data-scene-mode="cryobank" aria-pressed="false">Cryobank</button>
-                </div>
-              </div>
-              <div class="webgl-hud-bottom">
-                <span class="webgl-status-chip">3D Architectural Compound // Drag to orbit</span>
-                <div class="webgl-controls">
-                  <button type="button" class="webgl-mode-btn" data-scene-xray aria-pressed="false">X-Ray</button>
-                  <button type="button" class="webgl-mode-btn" data-scene-reset>Reset</button>
-                </div>
-              </div>
+        <div class="fac-hero__grid">
+          <div>
+            <span class="sapho-eyebrow sapho-eyebrow--on-dark">Laboratory Infrastructure</span>
+            <h1 id="facilities-hero-heading" class="fac-hero__title">
+              Controlled spaces for<br>
+              <span class="sapho-muted--on-dark">veterinary discovery.</span>
+            </h1>
+            <p style="font-size:0.98rem;line-height:1.68;color:rgba(235,244,245,0.82);max-width:52ch;margin-bottom:1.35rem;">
+              VetLab organizes laboratory premises around strict environmental separation—uniting sample reception locks, analytical zones, optical imaging stations, and cryogenic sample storage under traceable room governance.
+            </p>
+            <div class="fac-hero__note">
+              <strong>Architecture Disclosure:</strong> Spatial zones and equipment profiles illustrate reference workflows managed within VetLab software rather than unverified claims of physical premises, capacity, or accreditation.
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:0.75rem;margin-top:1.5rem;">
+              <a class="sapho-btn sapho-btn--mint" href="#facility-diorama" data-magnetic>
+                Explore 3D Compound
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+              <a class="sapho-btn sapho-btn--outline-dark" href="#airflow-zoning">Airflow &amp; Zoning</a>
             </div>
           </div>
 
-          <div style="padding:clamp(1.5rem,3vw,2.5rem);border-radius:var(--radius-lg);background:rgba(255,255,255,0.035);border:1px solid var(--border-on-dark);" data-reveal="right">
-            <p class="mono-code" data-facility-code style="color:var(--turquoise-400);margin-bottom:0.4rem;">PROFILE 01 // CONTAINMENT MODULE</p>
-            <h3 data-facility-title style="font-size:1.65rem;margin-bottom:0.85rem;">Biosafety Containment Environment Profile</h3>
-            <p data-facility-desc style="color:var(--text-on-dark-muted);margin-bottom:1.25rem;">
-              Reference laboratory module configured for negative pressure differential logging, pass-through airlock sequencing, and dedicated biological sample intake separation.
-            </p>
-            <ul data-facility-specs style="color:#d6ecee;padding-left:1.2rem;margin:0;">
-              <li>Directional airflow pressure-gradient tracking interface</li>
-              <li>Interlocked entry-exit access &amp; PPE protocol prompts</li>
-              <li>Dedicated bio-waste decontamination manifest logging</li>
-            </ul>
+          <div class="fac-hero__media-wrap">
+            <figure class="sapho-photo-frame fac-hero__media">
+              <img src="../assets/images/facilities-hero-corridor.jpg" alt="Modern veterinary laboratory corridor showing modular benchtop zones and cleanroom glass partitions" width="1080" height="820" loading="eager">
+            </figure>
+            <div class="fac-hero__float-bar">
+              <div>
+                <span class="mono-code" style="display:block;font-size:0.65rem;color:var(--sapho-ink-muted);text-transform:uppercase;letter-spacing:0.08em;">Reference Wings</span>
+                <span style="font-size:0.86rem;font-weight:500;">4 Interlocked Functional Zones</span>
+              </div>
+              <div>
+                <span class="mono-code" style="display:block;font-size:0.65rem;color:var(--sapho-ink-muted);text-transform:uppercase;letter-spacing:0.08em;">Airflow Strategy</span>
+                <span style="font-size:0.86rem;font-weight:500;">Directional Pressure Cascade</span>
+              </div>
+              <div>
+                <span class="mono-code" style="display:block;font-size:0.65rem;color:var(--sapho-ink-muted);text-transform:uppercase;letter-spacing:0.08em;">Traceability</span>
+                <span style="font-size:0.86rem;font-weight:500;">Clean / Containment Separation</span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 3: Representative Laboratory Equipment Categories -->
-    <section class="section-band band-ivory" aria-labelledby="fac-equip-heading">
-      <div class="container" data-tabs data-reveal>
-        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1.5rem;margin-bottom:2rem;">
-          <div>
-            <span class="eyebrow eyebrow--coral">Instrumentation Categories</span>
-            <h2 id="fac-equip-heading">Scientific Equipment Architecture</h2>
-          </div>
-          <div class="tab-bar" style="margin:0;" role="tablist" aria-label="Laboratory instrument categories">
-            <button type="button" class="tab-btn" role="tab" id="eq-t1" aria-controls="eq-p1" aria-selected="true">Optical Microscopy</button>
-            <button type="button" class="tab-btn" role="tab" id="eq-t2" aria-controls="eq-p2" aria-selected="false" tabindex="-1">Cryo Biobanking</button>
-          </div>
-        </div>
+    <!-- SECTION 02: Facility Overview & Interactive 3D Compound Diorama -->
+    <section class="fac-overview-section" id="facility-diorama" aria-labelledby="facility-diorama-heading">
+      <div class="sapho-container">
+        <div class="fac-diorama-shell" data-webgl-host data-reveal>
+          <div class="fac-diorama-bar">
+            <div>
+              <span class="sapho-eyebrow sapho-eyebrow--mint">Spatial Overview</span>
+              <h2 id="facility-diorama-heading" style="font-size:clamp(1.85rem,1.3rem + 2vw,2.7rem);margin:0;">
+                Interactive laboratory<br>
+                <span class="sapho-muted">wing architecture.</span>
+              </h2>
+            </div>
 
-        <div id="eq-p1" role="tabpanel" aria-labelledby="eq-t1" class="equipment-gallery-grid">
-          <figure class="media-frame" style="height:360px;margin:0;">
-            <img src="../assets/images/facilities-equip-microscope.jpg" alt="High-resolution confocal laboratory microscope workstation" width="900" height="620" loading="lazy">
-          </figure>
-          <div>
-            <span class="specimen-pill" style="margin-bottom:0.75rem;">CATEGORY // OPTICAL IMAGING</span>
-            <h3 style="margin-bottom:0.85rem;">Confocal &amp; Histological Microscopy Suites</h3>
-            <p style="color:var(--text-secondary);">
-              VetLab supports structured instrument maintenance logs, objective calibration verification, and digital whole-slide image linkage for optical imaging benches configured within a host facility.
-            </p>
-          </div>
-        </div>
-
-        <div id="eq-p2" role="tabpanel" aria-labelledby="eq-t2" class="equipment-gallery-grid" hidden>
-          <figure class="media-frame" style="height:360px;margin:0;">
-            <img src="../assets/images/facilities-equip-cryo.jpg" alt="Cryogenic sample repository and biological specimen archive equipment" width="900" height="620" loading="lazy">
-          </figure>
-          <div>
-            <span class="specimen-pill specimen-pill--amber" style="margin-bottom:0.75rem;">CATEGORY // LONG-TERM PRESERVATION</span>
-            <h3 style="margin-bottom:0.85rem;">Cryogenic Repository &amp; Cold-Chain Vaults</h3>
-            <p style="color:var(--text-secondary);">
-              Supports multi-tier rack-box-vial spatial mapping, freezer door-open excursion thresholds, and audited sample retrieval logs across long-term storage chambers.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 4: Interactive Environmental Air-Pressure Cascade Diagram -->
-    <section class="section-band band-subtle" aria-labelledby="fac-env-heading">
-      <div class="container split-asymmetric">
-        <div data-reveal="left">
-          <span class="eyebrow">Controlled Environments</span>
-          <h2 id="fac-env-heading" style="margin-bottom:1rem;">Airflow Cascade &amp; Pressure Zoning Logic</h2>
-          <p class="lead">Toggle an environmental zone to examine how laboratory architecture separates clean preparation areas from active biological sample handling.</p>
-
-          <div class="scope-chip-group" role="group" aria-label="Laboratory atmospheric zones">
-            <button type="button" class="scope-chip" data-air-zone="standard" aria-pressed="true">Standard Lab Zone</button>
-            <button type="button" class="scope-chip" data-air-zone="buffer" aria-pressed="false">Airlock Buffer</button>
-            <button type="button" class="scope-chip" data-air-zone="cleanroom" aria-pressed="false">Clean Prep Zone</button>
+            <div class="fac-wing-tabs" role="group" aria-label="Select reference laboratory wing">
+              <button type="button" class="fac-wing-btn is-active" data-scene-mode="containment" aria-pressed="true">Containment</button>
+              <button type="button" class="fac-wing-btn" data-scene-mode="molecular" aria-pressed="false">Molecular</button>
+              <button type="button" class="fac-wing-btn" data-scene-mode="microscopy" aria-pressed="false">Microscopy</button>
+              <button type="button" class="fac-wing-btn" data-scene-mode="cryobank" aria-pressed="false">Cryobank</button>
+            </div>
           </div>
 
-          <div style="padding:1.35rem;border-radius:var(--radius-md);background:var(--bg-elevated);border:1px solid var(--border-strong);">
-            <h3 data-air-zone-label style="margin-bottom:0.5rem;">General Analytical Laboratory Zone (Neutral Reference)</h3>
-            <p data-air-zone-detail style="color:var(--text-secondary);margin:0;">
-              Balanced ambient air exchange profile supporting routine specimen preparation, documentation desks, and non-infectious benchwork.
-            </p>
-          </div>
-        </div>
+          <div class="fac-diorama-grid">
+            <div class="fac-diorama-stage">
+              <canvas class="webgl-canvas" data-webgl-scene="facility-diorama" aria-label="Interactive 3D architectural compound model for veterinary research facility wings"></canvas>
+              <div class="webgl-hud">
+                <div class="webgl-hud-top">
+                  <span class="webgl-status-chip">Native WebGL Architectural Model</span>
+                </div>
+                <div class="webgl-hud-bottom">
+                  <span class="webgl-status-chip">Drag to rotate wing topology</span>
+                  <div class="webgl-controls">
+                    <button type="button" class="webgl-mode-btn" data-scene-xray aria-pressed="false">X-Ray Wireframe</button>
+                    <button type="button" class="webgl-mode-btn" data-scene-reset>Reset</button>
+                  </div>
+                </div>
+              </div>
+            </div>
 
-        <div data-reveal="right" style="padding:1.5rem;border-radius:var(--radius-lg);background:var(--bg-elevated);border:1px solid var(--border-strong);">
-          <svg viewBox="0 0 420 220" width="100%" height="220" role="img" aria-label="Laboratory airlock pressure cascade schematic showing Clean Prep, Airlock Buffer, and Standard Zone">
-            <rect x="16" y="34" width="115" height="146" rx="12" fill="rgba(10,186,181,0.12)" stroke="#0abab5" stroke-width="2"/>
-            <text x="73" y="65" text-anchor="middle" font-family="var(--font-mono)" font-size="10" fill="var(--text-primary)">CLEAN PREP</text>
-            <text x="73" y="84" text-anchor="middle" font-family="var(--font-mono)" font-size="9" fill="#0abab5">+ Positive</text>
-            <rect x="152" y="48" width="115" height="118" rx="12" fill="rgba(246,196,83,0.12)" stroke="#e59d23" stroke-width="2"/>
-            <text x="209" y="78" text-anchor="middle" font-family="var(--font-mono)" font-size="10" fill="var(--text-primary)">AIRLOCK</text>
-            <text x="209" y="96" text-anchor="middle" font-family="var(--font-mono)" font-size="9" fill="#e59d23">Transition</text>
-            <rect x="288" y="34" width="115" height="146" rx="12" fill="rgba(244,93,72,0.1)" stroke="#f45d48" stroke-width="2"/>
-            <text x="345" y="65" text-anchor="middle" font-family="var(--font-mono)" font-size="10" fill="var(--text-primary)">CONTAINMENT</text>
-            <text x="345" y="84" text-anchor="middle" font-family="var(--font-mono)" font-size="9" fill="#f45d48">- Directional</text>
-            <path d="M133 108 L149 108" stroke="var(--text-primary)" stroke-width="2" marker-end="url(#arrow)"/>
-            <path d="M269 108 L285 108" stroke="var(--text-primary)" stroke-width="2"/>
-          </svg>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 5: Unidirectional Sample vs. Personnel Circulation -->
-    <section class="section-band band-elevated" aria-labelledby="fac-flow-heading">
-      <div class="container container--narrow" data-reveal>
-        <span class="eyebrow eyebrow--green">Workflow Hygiene</span>
-        <h2 id="fac-flow-heading" style="margin-bottom:1.15rem;">Unidirectional Sample &amp; Researcher Circulation</h2>
-        <p class="lead">
-          To prevent reagent cross-contamination and maintain clear safety boundaries, VetLab models physical facility spaces with explicit directional movement between pre-analytical, analytical, and post-analytical zones.
-        </p>
-        <div class="welfare-pillars-strip" style="margin-top:2rem;">
-          <div>
-            <h4>01. Clean Reagent Flow</h4>
-            <p style="font-size:var(--text-sm);color:var(--text-secondary);">Unopened buffers, primers, and sterile consumables enter exclusively via clean corridors.</p>
-          </div>
-          <div>
-            <h4>02. Sample Containment Flow</h4>
-            <p style="font-size:var(--text-sm);color:var(--text-secondary);">Biological specimens route cleanly from logged reception stations directly to designated containment bays.</p>
+            <aside class="fac-profile-card">
+              <div>
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem;padding-bottom:0.85rem;margin-bottom:1.15rem;border-bottom:1px solid var(--sapho-border);">
+                  <span class="mono-code" data-facility-code style="font-size:0.72rem;color:var(--sapho-ink-muted);">REF-WING-01 // CONTAINMENT</span>
+                  <span style="background:rgba(196,236,199,0.45);color:var(--sapho-mint-ink);font-family:var(--sapho-mono);font-size:0.68rem;font-weight:500;padding:0.24rem 0.6rem;border-radius:4px;">Profile</span>
+                </div>
+                <h3 data-facility-title style="font-size:1.45rem;margin-bottom:0.75rem;">Containment &amp; Specimen Reception Wing</h3>
+                <p data-facility-desc style="font-size:0.93rem;line-height:1.62;color:var(--sapho-ink-body);margin-bottom:1.25rem;">
+                  Dedicated intake envelope isolating field-collected biological samples through airlock decontamination and initial barcoding before downstream routing.
+                </p>
+              </div>
+              <ul class="fac-spec-list" data-facility-specs>
+                <li>Separated primary sample triage and container sanitization bench</li>
+                <li>Pass-through interlock hatches preventing corridor backflow</li>
+                <li>Chain-of-custody barcode registration at point of entry</li>
+              </ul>
+            </aside>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 6: Facility Consultation Invitation -->
-    <section class="section-band band-sage" aria-labelledby="fac-cta-heading">
-      <div class="container container--narrow" style="text-align:center;" data-reveal>
-        <span class="eyebrow eyebrow--green">Infrastructure Consultation</span>
-        <h2 id="fac-cta-heading" style="margin-bottom:1rem;">Discuss Laboratory Management &amp; Facility Profiles</h2>
-        <p class="lead" style="margin-inline:auto;max-width:56ch;margin-bottom:1.75rem;">
-          Connect with our demonstration enquiry portal or inspect how laboratory service modules integrate with facility zoning.
-        </p>
-        <div class="btn-group" style="justify-content:center;">
-          <a class="btn btn--primary" href="contact.html">Open Contact Studio</a>
-          <a class="btn btn--ghost" href="laboratory-services.html">Laboratory Services</a>
+    <!-- SECTION 03: Laboratory Environments & Directional Airflow Cascade -->
+    <section class="fac-env-section" id="airflow-zoning" aria-labelledby="facility-airflow-heading">
+      <div class="sapho-container">
+        <article class="fac-env-card" data-reveal>
+          <div>
+            <span class="sapho-eyebrow sapho-eyebrow--mint">Laboratory Environments</span>
+            <h2 id="facility-airflow-heading" style="font-size:clamp(1.8rem,1.3rem + 1.85vw,2.55rem);margin-bottom:0.95rem;">
+              Directional airflow<br>
+              <span class="sapho-muted">&amp; zone separation.</span>
+            </h2>
+            <p style="font-size:0.94rem;line-height:1.65;color:var(--sapho-ink-body);margin-bottom:1.35rem;">
+              Distinct analytical rooms rely on conceptual zoning boundaries between general preparation, buffer pass-through locks, and dedicated diagnostic suites. Select any environment layer below to inspect its functional role.
+            </p>
+
+            <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:1.25rem;" role="group" aria-label="Inspect airflow environment zone">
+              <button type="button" class="fac-zone-btn is-active" data-air-zone="standard" aria-pressed="true">Zone A // Standard Prep</button>
+              <button type="button" class="fac-zone-btn" data-air-zone="buffer" aria-pressed="false">Zone B // Buffer Lock</button>
+              <button type="button" class="fac-zone-btn" data-air-zone="cleanroom" aria-pressed="false">Zone C // Clean Analytics</button>
+            </div>
+
+            <div class="fac-zone-readout" aria-live="polite">
+              <p class="mono-code" data-air-zone-label style="font-size:0.74rem;font-weight:500;margin:0 0 0.45rem;">ZONE A — STANDARD SAMPLE PREPARATION</p>
+              <p data-air-zone-detail style="font-size:0.92rem;line-height:1.6;color:var(--sapho-ink-body);margin:0;">
+                Baseline laboratory envelope structured for reagent staging, administrative manifests, and non-hazardous container inspection prior to lock entry.
+              </p>
+            </div>
+          </div>
+
+          <div class="fac-schematic-box">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.75rem;margin-bottom:1rem;">
+              <span class="mono-code" style="font-size:0.7rem;color:var(--sapho-mint);letter-spacing:0.08em;">CONCEPTUAL AIRFLOW CASCADE SCHEMATIC</span>
+              <span class="mono-code" style="font-size:0.68rem;color:rgba(255,255,255,0.58);">UNIDIRECTIONAL PATH</span>
+            </div>
+            <svg viewBox="0 0 540 245" width="100%" role="img" aria-label="Conceptual unidirectional airflow diagram from Zone A Standard Prep through Zone B Buffer Lock to Zone C Clean Analytics">
+              <defs>
+                <marker id="fac-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#c4ecc7"/>
+                </marker>
+              </defs>
+              <rect x="14" y="24" width="142" height="156" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.2)" stroke-width="1.2"/>
+              <text x="28" y="50" fill="#c4ecc7" font-family="JetBrains Mono, monospace" font-size="10">01 // ZONE A</text>
+              <text x="28" y="74" fill="#ffffff" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="500">Standard Prep</text>
+              <text x="28" y="98" fill="#9fb5b9" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5">Manifest Intake</text>
+              <text x="28" y="116" fill="#9fb5b9" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5">Media Staging</text>
+
+              <rect x="199" y="24" width="142" height="156" rx="8" fill="rgba(196,236,199,0.08)" stroke="rgba(196,236,199,0.38)" stroke-width="1.2"/>
+              <text x="213" y="50" fill="#c4ecc7" font-family="JetBrains Mono, monospace" font-size="10">02 // ZONE B</text>
+              <text x="213" y="74" fill="#ffffff" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="500">Buffer Lock</text>
+              <text x="213" y="98" fill="#cde0e2" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5">Interlock Doors</text>
+              <text x="213" y="116" fill="#cde0e2" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5">Pass-Through Hatch</text>
+
+              <rect x="384" y="24" width="142" height="156" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
+              <text x="398" y="50" fill="#c4ecc7" font-family="JetBrains Mono, monospace" font-size="10">03 // ZONE C</text>
+              <text x="398" y="74" fill="#ffffff" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="500">Clean Analytics</text>
+              <text x="398" y="98" fill="#9fb5b9" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5">Molecular Setup</text>
+              <text x="398" y="116" fill="#9fb5b9" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5">Microscopy Bench</text>
+
+              <line x1="158" y1="102" x2="195" y2="102" stroke="#c4ecc7" stroke-width="1.6" marker-end="url(#fac-arrow)"/>
+              <line x1="343" y1="102" x2="380" y2="102" stroke="#c4ecc7" stroke-width="1.6" marker-end="url(#fac-arrow)"/>
+
+              <line x1="24" y1="208" x2="516" y2="208" stroke="rgba(255,255,255,0.16)" stroke-dasharray="4 4"/>
+              <text x="24" y="226" fill="rgba(255,255,255,0.62)" font-family="JetBrains Mono, monospace" font-size="9.5">PRESSURE DIFFERENTIAL ILLUSTRATION — HOST INSTITUTION CONTROLS VERIFY ACTUAL SETPOINTS</text>
+            </svg>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 04: Equipment & Scientific Infrastructure Gallery -->
+    <section class="fac-equip-section" id="equipment-gallery" aria-labelledby="facility-equipment-heading">
+      <div class="sapho-container">
+        <div class="fac-equip-card" data-tabs data-reveal>
+          <div class="fac-equip-head">
+            <div>
+              <span class="sapho-eyebrow">Equipment &amp; Instrumentation</span>
+              <h2 id="facility-equipment-heading" style="font-size:clamp(1.85rem,1.3rem + 2vw,2.7rem);margin:0;">
+                Optical inspection &amp;<br>
+                <span class="sapho-muted">cryogenic sample storage.</span>
+              </h2>
+            </div>
+
+            <div class="tab-bar" role="tablist" aria-label="Facility equipment showcases">
+              <button type="button" class="tab-btn" id="eq-t1" role="tab" aria-selected="true" aria-controls="eq-p1">Optical Microscopy</button>
+              <button type="button" class="tab-btn" id="eq-t2" role="tab" aria-selected="false" aria-controls="eq-p2">Cryo Biobanking</button>
+            </div>
+          </div>
+
+          <div id="eq-p1" class="fac-equip-panel-wide" role="tabpanel" aria-labelledby="eq-t1">
+            <figure class="sapho-photo-frame">
+              <img src="../assets/images/facilities-equip-microscope.jpg" alt="Optical research microscope benchtop stage prepared for cellular pathology and stained tissue slide analysis" width="1100" height="720" loading="lazy">
+            </figure>
+            <div style="display:flex;flex-direction:column;justify-content:center;">
+              <span class="sapho-eyebrow sapho-eyebrow--mint">01 // Imaging Bay</span>
+              <h3 style="font-size:1.55rem;margin-bottom:0.8rem;">Optical Microscopy &amp; Histology Benches</h3>
+              <p style="font-size:0.94rem;line-height:1.65;color:var(--sapho-ink-body);margin-bottom:1rem;">
+                Dedicated vibration-isolated optical benches accommodate multi-objective transmitted and fluorescence slide review, ensuring crisp morphological observation across veterinary cytology and histopathology specimens.
+              </p>
+              <p style="font-size:0.94rem;line-height:1.65;color:var(--sapho-ink-body);margin-bottom:1.35rem;">
+                VetLab pairs slide rack positions directly with digital observation logs, staining batch records, and pathology case identifiers.
+              </p>
+              <a class="sapho-btn sapho-btn--outline-light" href="research-areas.html#pathology">Explore Pathology Disciplines</a>
+            </div>
+          </div>
+
+          <div id="eq-p2" class="fac-equip-panel-tall" role="tabpanel" aria-labelledby="eq-t2" hidden>
+            <figure class="sapho-photo-frame">
+              <img src="../assets/images/facilities-equip-cryo.jpg" alt="Organized cryogenic biobanking rack storing indexed veterinary serum and nucleic acid aliquots" width="840" height="960" loading="lazy">
+            </figure>
+            <div style="display:flex;flex-direction:column;justify-content:center;">
+              <span class="sapho-eyebrow sapho-eyebrow--mint">02 // Biorepository Wing</span>
+              <h3 style="font-size:1.55rem;margin-bottom:0.8rem;">Indexed Cryogenic Archive Systems</h3>
+              <p style="font-size:0.94rem;line-height:1.65;color:var(--sapho-ink-body);margin-bottom:1rem;">
+                Structured freezer and cryogenic tank inventories track biological aliquots by cane, box, and well coordinates—minimizing container retrieval exposure windows during longitudinal animal health studies.
+              </p>
+              <p style="font-size:0.94rem;line-height:1.65;color:var(--sapho-ink-body);margin-bottom:1.35rem;">
+                Every sample withdrawal or transfer records operator attribution and specimen lineage in accordance with institutional archiving rules.
+              </p>
+              <a class="sapho-btn sapho-btn--outline-light" href="laboratory-services.html">View Specimen Workflows</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 05: Research Environment & Dual-Corridor Circulation Split -->
+    <section class="fac-circ-section" id="circulation-architecture" aria-labelledby="facility-circulation-heading">
+      <div class="sapho-container">
+        <div class="fac-circ-split" data-reveal>
+          <div class="fac-circ-dark">
+            <span class="sapho-eyebrow sapho-eyebrow--on-dark">Unidirectional Circulation</span>
+            <h2 id="facility-circulation-heading" style="font-size:clamp(1.65rem,2.1vw,2.25rem);color:#ffffff;margin-bottom:0.85rem;">
+              01. Clean Reagent Flow
+            </h2>
+            <p style="font-size:0.93rem;line-height:1.65;color:rgba(235,244,245,0.8);margin-bottom:1.35rem;">
+              Autoclaved glassware, molecular enzyme mixes, and calibrated consumables enter analytical rooms strictly along designated clean-supply pathways—preventing any physical intersection with active biological extracts.
+            </p>
+            <div style="display:flex;flex-wrap:wrap;gap:0.45rem;">
+              <span class="mono-code" style="font-size:0.7rem;padding:0.3rem 0.65rem;border:1px solid rgba(196,236,199,0.28);border-radius:4px;color:var(--sapho-mint);">Reagent Staging</span>
+              <span class="mono-code" style="font-size:0.7rem;padding:0.3rem 0.65rem;border:1px solid rgba(196,236,199,0.28);border-radius:4px;color:var(--sapho-mint);">No Reverse Crossing</span>
+              <span class="mono-code" style="font-size:0.7rem;padding:0.3rem 0.65rem;border:1px solid rgba(196,236,199,0.28);border-radius:4px;color:var(--sapho-mint);">Supply Manifests</span>
+            </div>
+          </div>
+
+          <div class="fac-circ-white">
+            <span class="sapho-eyebrow">Containment Routing</span>
+            <h3 style="font-size:clamp(1.55rem,1.9vw,2.05rem);margin-bottom:0.85rem;">
+              02. Sample Containment Flow
+            </h3>
+            <p style="font-size:0.93rem;line-height:1.65;color:var(--sapho-ink-body);margin-bottom:1.45rem;">
+              Incoming animal specimens travel through sealed transfer carts from primary reception into extraction and diagnostic bays, keeping high-integrity documentation linked at every room handoff.
+            </p>
+            <div class="fac-flow-line">
+              <span>Intake Lock</span>
+              <span aria-hidden="true">-&gt;</span>
+              <span>Extraction &amp; Analysis</span>
+              <span aria-hidden="true">-&gt;</span>
+              <span>Cryo Archive</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 06: Closing CTA -->
+    <section class="fac-cta-section" aria-labelledby="facility-cta-heading">
+      <div class="sapho-container">
+        <div class="fac-cta-box" data-reveal>
+          <div>
+            <span class="sapho-eyebrow sapho-eyebrow--on-dark">Facility Collaboration</span>
+            <h2 id="facility-cta-heading" style="font-size:clamp(1.75rem,2.5vw,2.55rem);color:#ffffff;margin-bottom:0.65rem;">
+              Discuss institutional setups<br>
+              <span class="sapho-muted--on-dark">&amp; laboratory operations.</span>
+            </h2>
+            <p style="font-size:0.94rem;color:rgba(235,244,245,0.8);max-width:50ch;margin:0;">
+              Explore VetLab's client-side enquiry demo to review collaboration pathways or inspect analytical workflows on Laboratory Services.
+            </p>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+            <a class="sapho-btn sapho-btn--mint" href="contact.html" data-magnetic>
+              Open Contact Enquiry
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
+            </a>
+            <a class="sapho-btn sapho-btn--outline-dark" href="laboratory-services.html">Laboratory Services</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <footer class="sapho-footer">
+    <div class="sapho-container">
+      <div class="sapho-footer__grid">
         <div>
-          <a class="brand-mark" href="../index.html" style="color:#f4f9fa;"><span class="brand-emblem" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/><circle cx="12" cy="15.5" r="1.5" fill="currentColor"/></svg></span><span class="brand-text"><span class="brand-name">VetLab</span><span class="brand-tag" style="color:#89aeb8;">Veterinary Research Systems</span></span></a>
-          <p class="footer-brand-desc">Veterinary Research &amp; Animal Laboratory Management System designed for transparent specimen workflows, scientific collaboration, and animal welfare stewardship.</p>
+          <a class="sapho-brand" href="../index.html" style="padding:0;margin-bottom:0.85rem;">
+            <span class="sapho-brand__mark" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/><circle cx="12" cy="15.5" r="1.4" fill="currentColor"/></svg>
+            </span>
+            <span class="sapho-brand__text">
+              <span class="sapho-brand__name">VetLab</span>
+              <span class="sapho-brand__tag">Research Systems</span>
+            </span>
+          </a>
+          <p style="font-size:0.86rem;line-height:1.6;color:#9eb3b6;max-width:36ch;margin:0;">
+            Veterinary Research &amp; Animal Laboratory Management System designed for transparent specimen workflows, scientific collaboration, and animal welfare stewardship.
+          </p>
         </div>
-        <div><h3 class="footer-col-title">Research</h3><ul class="footer-links"><li><a href="about.html">About VetLab</a></li><li><a href="research-areas.html">Research Areas</a></li><li><a href="animal-research.html">Animal Research &amp; Welfare</a></li><li><a href="research-publications.html">Research Publications</a></li></ul></div>
-        <div><h3 class="footer-col-title">Operations</h3><ul class="footer-links"><li><a href="laboratory-services.html">Laboratory Services</a></li><li><a href="facilities.html">Facilities &amp; Infrastructure</a></li><li><a href="contact.html">Enquiry Studio</a></li></ul></div>
-        <div><h3 class="footer-col-title">System Transparency</h3><div class="footer-note-box">Facility profiles depict reference laboratory architectures supported by VetLab software rather than unverified physical premises.</div></div>
+
+        <div>
+          <h3 class="sapho-footer__title">Research</h3>
+          <ul class="sapho-footer__links">
+            <li><a href="about.html">About VetLab</a></li>
+            <li><a href="research-areas.html">Research Areas</a></li>
+            <li><a href="animal-research.html">Animal Research &amp; Welfare</a></li>
+            <li><a href="research-publications.html">Research Publications</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="sapho-footer__title">Operations</h3>
+          <ul class="sapho-footer__links">
+            <li><a href="laboratory-services.html">Laboratory Services</a></li>
+            <li><a href="facilities.html">Facilities &amp; Infrastructure</a></li>
+            <li><a href="contact.html">Enquiry Studio</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="sapho-footer__title">System Transparency</h3>
+          <div class="sapho-footer__note">
+            Facility profiles depict reference laboratory architectures supported by VetLab software rather than unverified physical premises.
+          </div>
+        </div>
       </div>
-      <div class="footer-bottom"><span>VetLab — Veterinary Research &amp; Animal Laboratory Management System</span><span class="mono-code">HTML5 / CSS3 / ES6 / Native WebGL</span></div>
+
+      <div class="sapho-footer__bottom">
+        <span>VetLab — Veterinary Research &amp; Animal Laboratory Management System</span>
+        <span class="mono-code">HTML5 / CSS3 / ES6 / Native WebGL</span>
+      </div>
     </div>
   </footer>
 
@@ -290,5 +447,6 @@
   <script defer src="../js/webgl/engine.js"></script>
   <script defer src="../js/webgl/scenes.js"></script>
   <script defer src="../js/pages/interactions.js"></script>
+  <script defer src="../js/pages/facilities.js"></script>
 </body>
 </html>

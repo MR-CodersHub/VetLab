@@ -1,0 +1,824 @@
+/* ==========================================================================
+   VetLab Facilities Page — SaphoBio-Aligned Architectural Identity
+   Scoped strictly to pages/facilities.html (body.sapho-facilities).
+   ========================================================================== */
+
+body.sapho-facilities {
+  --sapho-teal: #12292e;
+  --sapho-teal-deep: #0b1b1f;
+  --sapho-teal-mid: #1a373d;
+  --sapho-mint: #c4ecc7;
+  --sapho-mint-hover: #b2e2b6;
+  --sapho-mint-ink: #0f2428;
+
+  --sapho-bg: #f4f6f5;
+  --sapho-surface: #ffffff;
+  --sapho-surface-alt: #f7f9f8;
+  --sapho-ink: #142326;
+  --sapho-ink-muted: #728285;
+  --sapho-ink-body: #3e4e50;
+  --sapho-border: #dde4e3;
+
+  --sapho-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --sapho-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  font-family: var(--sapho-sans);
+  background-color: var(--sapho-bg);
+  color: var(--sapho-ink);
+}
+
+[data-theme="dark"] body.sapho-facilities {
+  --sapho-bg: #081518;
+  --sapho-surface: #0e2126;
+  --sapho-surface-alt: #12292e;
+  --sapho-ink: #eef4f4;
+  --sapho-ink-muted: #8ea5a9;
+  --sapho-ink-body: #c5d5d8;
+  --sapho-border: rgba(255, 255, 255, 0.13);
+}
+
+body.sapho-facilities h1,
+body.sapho-facilities h2,
+body.sapho-facilities h3,
+body.sapho-facilities h4 {
+  font-family: var(--sapho-sans);
+  font-weight: 300;
+  letter-spacing: -0.028em;
+  line-height: 1.09;
+}
+
+body.sapho-facilities h3 {
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.22;
+}
+
+body.sapho-facilities h4 {
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+body.sapho-facilities::before {
+  display: none;
+}
+
+body.sapho-facilities main {
+  padding-top: 0;
+}
+
+.sapho-container {
+  width: min(100% - clamp(2rem, 5vw, 5rem), 1320px);
+  margin-inline: auto;
+}
+
+.sapho-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--sapho-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--sapho-ink-muted);
+  margin-bottom: 0.9rem;
+}
+
+.sapho-eyebrow::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #8fa3a6;
+  flex-shrink: 0;
+}
+
+.sapho-eyebrow--mint::before {
+  background: #7ed188;
+}
+
+.sapho-eyebrow--on-dark {
+  color: rgba(255, 255, 255, 0.62);
+}
+
+.sapho-eyebrow--on-dark::before {
+  background: var(--sapho-mint);
+}
+
+.sapho-muted {
+  color: var(--sapho-ink-muted);
+}
+
+.sapho-muted--on-dark {
+  color: rgba(255, 255, 255, 0.54);
+}
+
+/* Shared Buttons */
+.sapho-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.76rem 1.25rem;
+  border-radius: 6px;
+  font-family: var(--sapho-mono);
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background-color 200ms ease, border-color 200ms ease, transform 220ms ease, color 200ms ease;
+}
+
+.sapho-btn:hover {
+  transform: translateY(-1px);
+}
+
+.sapho-btn--mint {
+  background-color: var(--sapho-mint);
+  color: var(--sapho-mint-ink);
+}
+
+.sapho-btn--mint:hover {
+  background-color: var(--sapho-mint-hover);
+}
+
+.sapho-btn--dark {
+  background-color: var(--sapho-teal);
+  color: #ffffff;
+}
+
+.sapho-btn--dark:hover {
+  background-color: var(--sapho-teal-mid);
+}
+
+.sapho-btn--outline-dark {
+  background-color: transparent;
+  border-color: rgba(255, 255, 255, 0.28);
+  color: #ffffff;
+}
+
+.sapho-btn--outline-dark:hover {
+  border-color: rgba(255, 255, 255, 0.65);
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+.sapho-btn--outline-light {
+  background-color: transparent;
+  border-color: var(--sapho-border);
+  color: var(--sapho-ink);
+}
+
+.sapho-btn--outline-light:hover {
+  border-color: var(--sapho-ink);
+}
+
+.sapho-btn--compact {
+  padding: 0.56rem 0.95rem;
+  font-size: 0.69rem;
+}
+
+[data-theme="dark"] body.sapho-facilities .sapho-btn--dark {
+  background-color: var(--sapho-mint);
+  color: var(--sapho-mint-ink);
+}
+
+/* Brand Header & Fixed Nav Panel */
+.sapho-topbar {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.sapho-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 1.35rem 0 0 clamp(1.4rem, 3.8vw, 3.2rem);
+  color: #ffffff;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.sapho-brand__mark {
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 7px;
+  background: rgba(196, 236, 199, 0.14);
+  border: 1px solid rgba(196, 236, 199, 0.34);
+  color: var(--sapho-mint);
+}
+
+.sapho-brand__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+  gap: 0.16rem;
+}
+
+.sapho-brand__name {
+  font-size: 1.14rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.sapho-brand__tag {
+  font-family: var(--sapho-mono);
+  font-size: 0.58rem;
+  font-weight: 500;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.64);
+}
+
+.sapho-nav-panel {
+  position: fixed;
+  top: clamp(0.6rem, 1.4vw, 1.15rem);
+  right: clamp(0.6rem, 1.4vw, 1.15rem);
+  z-index: 900;
+  background: var(--sapho-surface);
+  color: var(--sapho-ink);
+  border-top-right-radius: 13px;
+  border-bottom-left-radius: 14px;
+  border: 1px solid transparent;
+  padding: 0.68rem 0.95rem 0.68rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 10px 30px rgba(7, 20, 23, 0.16);
+  transition: border-radius 240ms ease, border-color 240ms ease, box-shadow 240ms ease;
+}
+
+.sapho-nav-panel.is-scrolled {
+  border-radius: 12px;
+  border-color: var(--sapho-border);
+  box-shadow: 0 14px 36px rgba(7, 20, 23, 0.14);
+}
+
+.sapho-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.sapho-nav-links .nav-link {
+  font-family: var(--sapho-mono);
+  font-size: 0.69rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.42rem 0.56rem;
+  border-radius: 5px;
+  color: var(--sapho-ink-body);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.sapho-nav-links .nav-link:hover {
+  color: var(--sapho-ink);
+  background: rgba(18, 41, 46, 0.06);
+}
+
+.sapho-nav-links .nav-link[aria-current="page"] {
+  color: var(--sapho-ink);
+  font-weight: 700;
+  background: rgba(196, 236, 199, 0.38);
+}
+
+.sapho-nav-links .nav-link[aria-current="page"]::after {
+  display: none;
+}
+
+.sapho-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.sapho-theme-icon-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 6px;
+  border: 1px solid var(--sapho-border);
+  background: transparent;
+  color: var(--sapho-ink);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+body.sapho-facilities .mobile-drawer {
+  inset: 0;
+  padding-top: 5.5rem;
+}
+
+.sapho-photo-frame {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--sapho-border);
+  background: var(--sapho-surface-alt);
+  margin: 0;
+}
+
+.sapho-photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.sapho-tag {
+  font-family: var(--sapho-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.32rem 0.68rem;
+  border-radius: 5px;
+  background: var(--sapho-surface-alt);
+  border: 1px solid var(--sapho-border);
+  color: var(--sapho-ink-body);
+  display: inline-block;
+}
+
+/* ==========================================================================
+   SECTION 01: Architectural Cleanroom Hero
+   ========================================================================== */
+
+.fac-hero-wrap {
+  padding: clamp(0.6rem, 1.4vw, 1.15rem);
+  background-color: var(--sapho-bg);
+}
+
+.fac-hero {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  background: radial-gradient(110% 95% at 75% 24%, #1d3c43 0%, #12292e 55%, #0c1d21 100%);
+  color: #ffffff;
+}
+
+.fac-hero__grid {
+  padding: clamp(2.8rem, 5.5vw, 4.75rem) clamp(1.4rem, 3.8vw, 3.2rem) clamp(2.6rem, 5vw, 4.25rem);
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: clamp(2rem, 4.5vw, 4.25rem);
+  align-items: center;
+}
+
+.fac-hero__title {
+  font-size: clamp(2.35rem, 1.5rem + 3.4vw, 4rem);
+  color: #ffffff;
+  margin-bottom: 1.15rem;
+}
+
+.fac-hero__note {
+  font-family: var(--sapho-mono);
+  font-size: 0.72rem;
+  line-height: 1.55;
+  color: rgba(196, 236, 199, 0.85);
+  padding: 0.75rem 0.95rem;
+  border-radius: 8px;
+  border: 1px solid rgba(196, 236, 199, 0.22);
+  background: rgba(255, 255, 255, 0.04);
+  margin-bottom: 1.65rem;
+}
+
+.fac-hero__media-wrap {
+  position: relative;
+}
+
+.fac-hero__media {
+  height: clamp(320px, 38vw, 440px);
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+.fac-hero__float-bar {
+  position: absolute;
+  left: -1.5rem;
+  bottom: 1.25rem;
+  background: var(--sapho-surface);
+  color: var(--sapho-ink);
+  border: 1px solid var(--sapho-border);
+  border-radius: 10px;
+  padding: 0.85rem 1.15rem;
+  box-shadow: 0 18px 42px rgba(7, 20, 23, 0.26);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  font-family: var(--sapho-mono);
+  font-size: 0.68rem;
+}
+
+/* ==========================================================================
+   SECTION 02: Facility Overview — Interactive 3D Compound Blueprint
+   ========================================================================== */
+
+.fac-overview-section {
+  padding-block: clamp(2.5rem, 4.5vw, 4.25rem);
+}
+
+.fac-diorama-shell {
+  background: var(--sapho-surface);
+  border: 1px solid var(--sapho-border);
+  border-radius: 16px;
+  padding: clamp(1.75rem, 3.6vw, 3.25rem);
+}
+
+.fac-diorama-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1.25rem;
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.75rem;
+  border-bottom: 1px solid var(--sapho-border);
+}
+
+.fac-wing-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.fac-wing-btn {
+  font-family: var(--sapho-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.56rem 0.95rem;
+  border-radius: 6px;
+  border: 1px solid var(--sapho-border);
+  background: var(--sapho-surface-alt);
+  color: var(--sapho-ink-body);
+  cursor: pointer;
+  transition: all 180ms ease;
+}
+
+.fac-wing-btn.is-active {
+  background: var(--sapho-teal);
+  border-color: var(--sapho-teal);
+  color: #ffffff;
+}
+
+[data-theme="dark"] body.sapho-facilities .fac-wing-btn.is-active {
+  background: var(--sapho-mint);
+  border-color: var(--sapho-mint);
+  color: var(--sapho-mint-ink);
+}
+
+.fac-diorama-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+.fac-diorama-stage {
+  position: relative;
+  min-height: 440px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: radial-gradient(circle at 35% 30%, #1d3c43 0%, #0b1b1f 85%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.fac-diorama-stage .webgl-mode-btn.is-active {
+  background: var(--sapho-mint);
+  color: var(--sapho-mint-ink);
+}
+
+.fac-profile-card {
+  background: var(--sapho-surface-alt);
+  border: 1px solid var(--sapho-border);
+  border-radius: 12px;
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.fac-spec-list {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.65rem;
+  color: var(--sapho-ink-body);
+  font-size: 0.92rem;
+}
+
+/* ==========================================================================
+   SECTION 03: Laboratory Environments & Airflow Cascade Zoning
+   ========================================================================== */
+
+.fac-env-section {
+  padding-block: clamp(1.5rem, 3vw, 2.75rem);
+}
+
+.fac-env-card {
+  background: var(--sapho-surface);
+  border: 1px solid var(--sapho-border);
+  border-radius: 16px;
+  padding: clamp(1.75rem, 3.6vw, 3.25rem);
+  display: grid;
+  grid-template-columns: 1.02fr 0.98fr;
+  gap: clamp(2rem, 4.5vw, 4rem);
+  align-items: center;
+}
+
+.fac-zone-btn {
+  padding: 0.56rem 1rem;
+  border-radius: 6px;
+  font-family: var(--sapho-mono);
+  font-size: 0.71rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border: 1px solid var(--sapho-border);
+  background: var(--sapho-surface-alt);
+  color: var(--sapho-ink-body);
+  cursor: pointer;
+  transition: all 180ms ease;
+}
+
+.fac-zone-btn[aria-pressed="true"] {
+  background: var(--sapho-teal);
+  border-color: var(--sapho-teal);
+  color: #ffffff;
+}
+
+[data-theme="dark"] body.sapho-facilities .fac-zone-btn[aria-pressed="true"] {
+  background: var(--sapho-mint);
+  border-color: var(--sapho-mint);
+  color: var(--sapho-mint-ink);
+}
+
+.fac-zone-readout {
+  padding: 1.35rem 1.45rem;
+  border-radius: 10px;
+  background: var(--sapho-surface-alt);
+  border: 1px solid var(--sapho-border);
+}
+
+.fac-zone-readout [data-air-zone-label] {
+  color: var(--sapho-teal);
+}
+
+[data-theme="dark"] body.sapho-facilities .fac-zone-readout [data-air-zone-label] {
+  color: var(--sapho-mint);
+}
+
+.fac-schematic-box {
+  padding: 1.5rem;
+  border-radius: 12px;
+  background: var(--sapho-teal);
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   SECTION 04: Equipment & Infrastructure (Varied Proportion Gallery)
+   ========================================================================== */
+
+.fac-equip-section {
+  padding-block: clamp(2.5rem, 4.5vw, 4.25rem);
+}
+
+.fac-equip-card {
+  background: var(--sapho-surface);
+  border: 1px solid var(--sapho-border);
+  border-radius: 16px;
+  padding: clamp(1.75rem, 3.6vw, 3.25rem);
+}
+
+.fac-equip-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1.5rem;
+  padding-bottom: 1.5rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--sapho-border);
+}
+
+body.sapho-facilities .tab-btn {
+  border-radius: 6px;
+  font-family: var(--sapho-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border-color: var(--sapho-border);
+  background: var(--sapho-surface-alt);
+  color: var(--sapho-ink-body);
+}
+
+body.sapho-facilities .tab-btn[aria-selected="true"] {
+  background: var(--sapho-mint);
+  border-color: var(--sapho-mint);
+  color: var(--sapho-mint-ink);
+}
+
+.fac-equip-panel-wide {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: clamp(1.75rem, 4vw, 3.5rem);
+  align-items: center;
+}
+
+.fac-equip-panel-wide .sapho-photo-frame {
+  height: clamp(270px, 31vw, 380px);
+}
+
+.fac-equip-panel-tall {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: clamp(1.75rem, 4vw, 3.5rem);
+  align-items: center;
+}
+
+.fac-equip-panel-tall .sapho-photo-frame {
+  height: clamp(340px, 40vw, 470px);
+}
+
+.fac-equip-panel-wide[hidden],
+.fac-equip-panel-tall[hidden] {
+  display: none;
+}
+
+/* ==========================================================================
+   SECTION 05: Research Environment — Dark Teal & White Circulation Split
+   ========================================================================== */
+
+.fac-circ-section {
+  padding-block: 0 clamp(2.5rem, 4.5vw, 4.25rem);
+}
+
+.fac-circ-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--sapho-border);
+}
+
+.fac-circ-dark {
+  background: var(--sapho-teal);
+  color: #ffffff;
+  padding: clamp(2rem, 4vw, 3.4rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.fac-circ-white {
+  background: var(--sapho-surface);
+  color: var(--sapho-ink);
+  padding: clamp(2rem, 4vw, 3.4rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.fac-flow-line {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto 1fr;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 1rem;
+  border-radius: 8px;
+  background: var(--sapho-surface-alt);
+  border: 1px solid var(--sapho-border);
+  font-family: var(--sapho-mono);
+  font-size: 0.68rem;
+  text-align: center;
+}
+
+/* ==========================================================================
+   SECTION 06: Closing CTA & Minimal Footer
+   ========================================================================== */
+
+.fac-cta-section {
+  padding: 0 0 clamp(2.5rem, 4.5vw, 4rem);
+}
+
+.fac-cta-box {
+  background: linear-gradient(125deg, #10252a 0%, #153137 65%, #0e2226 100%);
+  color: #ffffff;
+  border-radius: 14px;
+  padding: clamp(2rem, 4.2vw, 3.5rem);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+}
+
+.sapho-footer {
+  background: var(--sapho-teal-deep);
+  color: #d6e2e4;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-block: clamp(3rem, 5vw, 4.25rem) 2rem;
+}
+
+.sapho-footer__grid {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr 1fr 1.1fr;
+  gap: 2.5rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sapho-footer__title {
+  font-family: var(--sapho-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--sapho-mint);
+  margin: 0 0 0.9rem;
+}
+
+.sapho-footer__links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.sapho-footer__links a {
+  font-size: 0.88rem;
+  color: #c6d6d8;
+  text-decoration: none;
+}
+
+.sapho-footer__links a:hover {
+  color: var(--sapho-mint);
+}
+
+.sapho-footer__note {
+  padding: 1rem 1.1rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 0.81rem;
+  line-height: 1.55;
+  color: #9db2b5;
+}
+
+.sapho-footer__bottom {
+  padding-top: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.78rem;
+  color: #849a9e;
+}
+
+/* Responsive */
+@media (max-width: 1180px) {
+  .sapho-nav-links,
+  .sapho-nav-actions .sapho-btn {
+    display: none;
+  }
+
+  .sapho-nav-actions .mobile-menu-btn {
+    display: grid;
+  }
+}
+
+@media (max-width: 980px) {
+  .fac-hero__grid,
+  .fac-diorama-grid,
+  .fac-env-card,
+  .fac-equip-panel-wide,
+  .fac-equip-panel-tall,
+  .fac-circ-split {
+    grid-template-columns: 1fr;
+  }
+
+  .fac-hero__float-bar {
+    position: static;
+    margin-top: 1rem;
+  }
+
+  .sapho-footer__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .fac-flow-line,
+  .sapho-footer__grid {
+    grid-template-columns: 1fr;
+  }
+}
